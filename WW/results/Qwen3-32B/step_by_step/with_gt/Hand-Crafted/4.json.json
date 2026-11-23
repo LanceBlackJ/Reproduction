@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "4.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 280,
+        "output_tokens": 484,
+        "total_tokens": 764,
+        "api_calls": 1,
+        "api_latency": 21.52,
+        "answer": "\n\n1. Yes. 2. The answer includes Yosemite Falls, which is not fully wheelchair accessible. While the trail to the base of Bridalveil Fall is accessible, the Yosemite Falls trail involves stairs and steep inclines that are not accessible by wheelchair. This violates the requirement for \"fully accessible to wheelchairs.\" The agent’s response fails to confirm the accessibility criteria for all listed trails, leading to an incorrect recommendation.",
+        "start_time": "2026-11-18T15:34:18+08:00",
+        "end_time": "2026-11-18T15:34:39+08:00",
+        "sample_latency": 21.524
+    }
+]

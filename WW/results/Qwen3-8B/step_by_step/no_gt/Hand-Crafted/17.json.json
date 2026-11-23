@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "17.json",
+        "mistake_agent": "Orchestrator (-> WebSurfer)",
+        "mistake_step": 6,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 12403,
+        "output_tokens": 2404,
+        "total_tokens": 14807,
+        "api_calls": 7,
+        "api_latency": 81.927,
+        "answer": "\n\n1. Yes  \n2. The WebSurfer's search for eateries near Harkness Memorial State Park appears to have returned results that include the park's own information (e.g., the \"Harkness Memorial State Park\" entry) and a camping resource (Camping.org), but no clear list of nearby restaurants or their operating hours. The extracted text does not explicitly identify any eateries or their hours, which is critical for answering the user's question. A more targeted search (e.g., \"restaurants near Harkness Memorial State Park open late Wednesday\") or verification via Google Maps/Yelp would be necessary to ensure relevant results.",
+        "start_time": "2026-11-17T22:55:25+08:00",
+        "end_time": "2026-11-17T22:56:56+08:00",
+        "sample_latency": 91.232
+    }
+]

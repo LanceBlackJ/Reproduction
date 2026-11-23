@@ -1,0 +1,17 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "58.json",
+        "input_tokens": 73556,
+        "output_tokens": 28,
+        "total_tokens": 73584,
+        "api_calls": 7,
+        "api_latency": 49.749,
+        "mistake_step": 101,
+        "agent_correct": false,
+        "step_correct": false,
+        "start_time": "2026-11-17T22:04:12+08:00",
+        "end_time": "2026-11-17T22:05:50+08:00",
+        "sample_latency": 97.716
+    }
+]

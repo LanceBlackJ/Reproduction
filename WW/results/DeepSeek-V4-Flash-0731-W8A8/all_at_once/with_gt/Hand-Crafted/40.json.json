@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "40.json",
+        "input_tokens": 10092,
+        "output_tokens": 145,
+        "total_tokens": 10237,
+        "api_calls": 1,
+        "api_latency": 5.944,
+        "answer": "Agent Name: WebSurfer\nStep Number: 8\nReason for Mistake: The WebSurfer incorrectly used a property located in Yakima, WA (2014 S 62nd Ave) as the answer for Prince Edward Island, despite the listing clearly showing the address and state as Washington. The agent also failed to properly apply the date filter (June 2022–May 2024) or verify the beds/baths and location criteria. Additionally, the agent prematurely produced a final answer (\"67 Maclellan Rd\") without confirming its specs or location, and the \"6148 sqft\" figure from the metadata was from the wrong property, not a verified PEI listing meeting all conditions.",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 8,
+        "mistake_reason": "The WebSurfer incorrectly used a property located in Yakima, WA (2014 S 62nd Ave) as the answer for Prince Edward Island, despite the listing clearly showing the address and state as Washington. The agent also failed to properly apply the date filter (June 2022–May 2024) or verify the beds/baths and location criteria. Additionally, the agent prematurely produced a final answer (\"67 Maclellan Rd\") without confirming its specs or location, and the \"6148 sqft\" figure from the metadata was from the wrong property, not a verified PEI listing meeting all conditions.",
+        "agent_correct": true,
+        "step_correct": false,
+        "start_time": "2026-11-16T23:54:44+08:00",
+        "end_time": "2026-11-16T23:55:01+08:00",
+        "sample_latency": 17.13
+    }
+]

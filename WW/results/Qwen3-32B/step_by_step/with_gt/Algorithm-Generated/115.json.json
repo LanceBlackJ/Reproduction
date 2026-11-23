@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "115.json",
+        "mistake_agent": "ProblemSolving_Expert",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 528,
+        "output_tokens": 448,
+        "total_tokens": 976,
+        "api_calls": 1,
+        "api_latency": 26.693,
+        "answer": "\n\n1. Yes  \n2. The calculated savings of $55 is incorrect. Using the verified costs ($60 daily ticket and $120 season pass), the correct savings would be (4 visits × $60) - $120 = $240 - $120 = $120. The final answer contradicts the data provided in the conversation history, indicating an error in the calculation or reasoning process.",
+        "start_time": "2026-11-18T11:12:18+08:00",
+        "end_time": "2026-11-18T11:12:46+08:00",
+        "sample_latency": 28.052
+    }
+]

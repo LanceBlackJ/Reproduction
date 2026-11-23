@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "20.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 350,
+        "output_tokens": 522,
+        "total_tokens": 872,
+        "api_calls": 1,
+        "api_latency": 16.628,
+        "answer": "\n\n1. Yes  \n2. The user's question lacks specific details about the time spans measured in the two papers (e.g., exact durations or timestamps), making it impossible to calculate the difference in seconds without additional information. The query is too vague to proceed with an accurate answer.",
+        "start_time": "2026-11-17T22:56:25+08:00",
+        "end_time": "2026-11-17T22:56:42+08:00",
+        "sample_latency": 16.63
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "23.json",
+        "mistake_agent": "Orchestrator (thought)",
+        "mistake_step": 1,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 1223,
+        "output_tokens": 846,
+        "total_tokens": 2069,
+        "api_calls": 2,
+        "api_latency": 42.909,
+        "answer": "\n\n1. Yes  \n2. The most recent agent’s action (the Orchestrator’s initial plan) does not include any evidence that the WebSurfer agent actually performed the required web searches for shipping rates from FedEx, DHL, or USPS. The answer is presented without showing how the rates were gathered or compared, which is critical for verifying correctness. The process assumes the answer is correct but lacks documented steps to confirm it.",
+        "start_time": "2026-11-18T11:29:25+08:00",
+        "end_time": "2026-11-18T11:30:09+08:00",
+        "sample_latency": 44.598
+    }
+]

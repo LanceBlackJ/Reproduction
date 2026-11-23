@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "47.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 287,
+        "output_tokens": 465,
+        "total_tokens": 752,
+        "api_calls": 1,
+        "api_latency": 20.716,
+        "answer": "\n\n1. Yes. 2. The answer includes Morocco, which is incorrect. Historical World Bank data indicates Morocco's gross savings rate did not consistently exceed 35% of GDP for all years between 2001-2010. Countries like Brunei, China, and Singapore are correct, but Morocco's inclusion introduces an error that could mislead the problem-solving process.",
+        "start_time": "2026-11-18T15:35:05+08:00",
+        "end_time": "2026-11-18T15:35:26+08:00",
+        "sample_latency": 21.053
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "28.json",
+        "input_tokens": 11206,
+        "output_tokens": 143,
+        "total_tokens": 11349,
+        "api_calls": 1,
+        "api_latency": 9.649,
+        "answer": "\nAgent Name: WebSurfer\nStep Number: 8\nReason for Mistake: WebSurfer made an error in the address input step. When typing \"831 Christian St, Philadelphia, PA 19147\" into the \"Ending Address\" field, the OCR shows the address was incorrectly captured as \"1 St, Philadelphia, PA 19147\" instead of \"831 Christian St, Philadelphia, PA 19147\". This data entry error led to incorrect distance calculations, which ultimately contributed to providing the wrong answer (12 Steps Down instead of the correct answer \"For Pete's Sake\"). The correct distance measurements could not be properly calculated due to this address input mistake.",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 8,
+        "mistake_reason": "WebSurfer made an error in the address input step. When typing \"831 Christian St, Philadelphia, PA 19147\" into the \"Ending Address\" field, the OCR shows the address was incorrectly captured as \"1 St, Philadelphia, PA 19147\" instead of \"831 Christian St, Philadelphia, PA 19147\". This data entry error led to incorrect distance calculations, which ultimately contributed to providing the wrong answer (12 Steps Down instead of the correct answer \"For Pete's Sake\"). The correct distance measurements could not be properly calculated due to this address input mistake.",
+        "agent_correct": true,
+        "step_correct": true,
+        "start_time": "2026-11-17T18:42:32+08:00",
+        "end_time": "2026-11-17T18:42:43+08:00",
+        "sample_latency": 10.399
+    }
+]

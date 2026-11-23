@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "35.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 261,
+        "output_tokens": 344,
+        "total_tokens": 605,
+        "api_calls": 1,
+        "api_latency": 11.02,
+        "answer": "\n\n1. Yes  \n2. The answer assumes the cost difference between the season pass and daily tickets is known, but the problem as presented does not provide the prices for either the season pass or daily tickets. Without this critical information, the calculation of savings cannot be validated or reproduced, making the answer incomplete and potentially misleading.",
+        "start_time": "2026-11-17T23:23:34+08:00",
+        "end_time": "2026-11-17T23:23:47+08:00",
+        "sample_latency": 13.747
+    }
+]

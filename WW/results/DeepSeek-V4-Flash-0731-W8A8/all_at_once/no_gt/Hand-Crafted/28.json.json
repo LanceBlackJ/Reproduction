@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "28.json",
+        "input_tokens": 11244,
+        "output_tokens": 139,
+        "total_tokens": 11383,
+        "api_calls": 1,
+        "api_latency": 4.373,
+        "answer": "Agent Name: WebSurfer\nStep Number: 11\nReason for Mistake: The WebSurfer incorrectly entered the ending address as \"1 St, Philadelphia, PA 19147\" instead of \"831 Christian St, Philadelphia, PA 19147\" when using the Map Developers tool. This typo caused the calculated distance (0.66 miles straight line, 0.91 miles driving) to be for a different, incorrect location, leading to an unreliable measurement for 12 Steps Down. This error undermined the ability to correctly compare distances among the bars and ultimately led to the premature and inaccurate final answer of \"12 Steps Down\" as the closest wheelchair-accessible bar.",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 11,
+        "mistake_reason": "The WebSurfer incorrectly entered the ending address as \"1 St, Philadelphia, PA 19147\" instead of \"831 Christian St, Philadelphia, PA 19147\" when using the Map Developers tool. This typo caused the calculated distance (0.66 miles straight line, 0.91 miles driving) to be for a different, incorrect location, leading to an unreliable measurement for 12 Steps Down. This error undermined the ability to correctly compare distances among the bars and ultimately led to the premature and inaccurate final answer of \"12 Steps Down\" as the closest wheelchair-accessible bar.",
+        "agent_correct": true,
+        "step_correct": false,
+        "start_time": "2026-11-16T23:46:52+08:00",
+        "end_time": "2026-11-16T23:47:01+08:00",
+        "sample_latency": 9.431
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "73.json",
+        "mistake_agent": "DoctorWhoScript_Expert",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 544,
+        "output_tokens": 436,
+        "total_tokens": 980,
+        "api_calls": 1,
+        "api_latency": 20.054,
+        "answer": "\n\n1. Yes. 2. The answer \"THE CASTLE\" is incorrect because the official script for Doctor Who Series 9, Episode 11 (\"The Castle of Blood\") specifies the first scene heading as \"THE CASTLE OF BLOOD.\" The provided answer omits \"OF BLOOD,\" which is part of the exact setting name required by the problem's constraints. This omission violates the requirement to reproduce the setting \"exactly as it appears in the first scene heading.\"",
+        "start_time": "2026-11-18T11:23:26+08:00",
+        "end_time": "2026-11-18T11:23:46+08:00",
+        "sample_latency": 20.399
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "50.json",
+        "mistake_agent": "Orchestrator (thought)",
+        "mistake_step": 1,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 1146,
+        "output_tokens": 937,
+        "total_tokens": 2083,
+        "api_calls": 2,
+        "api_latency": 52.338,
+        "answer": "\n\n1. Yes. 2. The initial plan assumes WebSurfer can accurately identify restaurants within 1 block of Washington Square Park, but this step lacks a concrete method to verify proximity (e.g., using geolocation data or map APIs). A general web search might return restaurants labeled as \"nearby\" without precise distance filtering, risking inclusion of places beyond 1 block. This could lead to incorrect results in subsequent steps.",
+        "start_time": "2026-11-18T11:06:49+08:00",
+        "end_time": "2026-11-18T11:07:42+08:00",
+        "sample_latency": 53.025
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "73.json",
+        "input_tokens": 1275,
+        "output_tokens": 708,
+        "total_tokens": 1983,
+        "api_calls": 1,
+        "api_latency": 18.514,
+        "answer": "\n\nAgent Name: DoctorWhoScript_Expert  \nStep Number: 2  \nReason for Mistake: The DoctorWhoScript_Expert provided \"INT. CASTLE BEDROOM\" as the first scene heading but omitted the \"- NIGHT\" designation, which is explicitly included in the official script's first scene heading for \"Heaven Sent.\" This omission violates the constraint to provide the setting *exactly* as it appears in the script, leading to an incomplete answer. The error was first introduced in step 2 when the expert first shared the setting.",
+        "mistake_agent": "DoctorWhoScript_Expert",
+        "mistake_step": 2,
+        "mistake_reason": "The DoctorWhoScript_Expert provided \"INT. CASTLE BEDROOM\" as the first scene heading but omitted the \"- NIGHT\" designation, which is explicitly included in the official script's first scene heading for \"Heaven Sent.\" This omission violates the constraint to provide the setting *exactly* as it appears in the script, leading to an incomplete answer. The error was first introduced in step 2 when the expert first shared the setting.",
+        "agent_correct": false,
+        "step_correct": false,
+        "start_time": "2026-11-17T22:13:39+08:00",
+        "end_time": "2026-11-17T22:13:58+08:00",
+        "sample_latency": 18.89
+    }
+]

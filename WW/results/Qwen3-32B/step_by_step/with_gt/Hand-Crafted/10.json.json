@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "10.json",
+        "mistake_agent": "Orchestrator (-> WebSurfer)",
+        "mistake_step": 3,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 3697,
+        "output_tokens": 2165,
+        "total_tokens": 5862,
+        "api_calls": 4,
+        "api_latency": 105.405,
+        "answer": "\n\n1. Yes. 2. The answer \"Potash Markets - Clark Street\" was provided prematurely before completing the outlined steps. The agents had not yet verified the geographic boundaries of Lincoln Park, identified supermarkets within 2 blocks, or confirmed salad prices. Providing a specific answer without completing these foundational steps risks inaccuracies and skips critical validation. The process requires first establishing location data and price checks before finalizing the answer.",
+        "start_time": "2026-11-18T11:26:55+08:00",
+        "end_time": "2026-11-18T11:28:47+08:00",
+        "sample_latency": 111.384
+    }
+]

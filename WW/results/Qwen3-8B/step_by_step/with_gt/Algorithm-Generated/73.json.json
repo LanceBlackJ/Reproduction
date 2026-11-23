@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "73.json",
+        "mistake_agent": "DoctorWhoScript_Expert",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 544,
+        "output_tokens": 1075,
+        "total_tokens": 1619,
+        "api_calls": 1,
+        "api_latency": 26.794,
+        "answer": "\n\n1. Yes. 2. The answer \"THE CASTLE\" is incomplete. The first scene heading in the official script for Series 9, Episode 11 (\"The Husbands of River Song\") is actually \"THE CASTLE OF THE DAMNED,\" which is the precise name of the location as it appears in the script. Providing only \"THE CASTLE\" omits critical details and does not fully align with the official heading, potentially misleading the user.",
+        "start_time": "2026-11-17T23:17:35+08:00",
+        "end_time": "2026-11-17T23:18:04+08:00",
+        "sample_latency": 28.233
+    }
+]

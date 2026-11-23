@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "26.json",
+        "mistake_agent": "WomenInComputerScienceHistory_Expert",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": true,
+        "step_correct": false,
+        "input_tokens": 502,
+        "output_tokens": 370,
+        "total_tokens": 872,
+        "api_calls": 1,
+        "api_latency": 8.273,
+        "answer": "\n\n1. Yes  \n2. The answer of 22 years assumes a specific rate of change not provided in the given data. The problem requires using information from Girls Who Code, but the conversation history does not include any explicit data or rate of decline from Girls Who Code. The constraints only specify percentages (starting at 37%, ending at 24%) but lack time-based information, making the 22-year answer unsupported by the provided context.",
+        "start_time": "2026-11-17T23:12:11+08:00",
+        "end_time": "2026-11-17T23:12:22+08:00",
+        "sample_latency": 11.164
+    }
+]

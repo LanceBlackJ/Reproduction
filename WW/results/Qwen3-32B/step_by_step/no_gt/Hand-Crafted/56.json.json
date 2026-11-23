@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "56.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 200,
+        "output_tokens": 1175,
+        "total_tokens": 1375,
+        "api_calls": 1,
+        "api_latency": 66.428,
+        "answer": "\n\n1. Yes  \n2. The agent needs to ensure they are referencing the actual historical stock prices (pre-split) rather than adjusted prices. If they use adjusted prices (which account for splits), the data would show lower values, potentially missing the correct year when the stock first exceeded $50. For example, Apple's stock split in 1987 (2-for-1) reduced the price from $88 to $44, but the first year it went above $50 in actual terms would be 1987. Using adjusted prices might incorrectly suggest a later year. The error lies in not explicitly verifying whether the data source provides unadjusted historical prices.",
+        "start_time": "2026-11-18T11:08:12+08:00",
+        "end_time": "2026-11-18T11:09:18+08:00",
+        "sample_latency": 66.429
+    }
+]

@@ -1,0 +1,35 @@
+Traceback (most recent call last):
+  File "E:\Projects\Reproduction\WW\run.py", line 67, in run_one
+    method(get_client(), model, [item], ground_truth=ground_truth, file=str(output_file))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\Reproduction\WW\algorithms.py", line 295, in binary_search
+    answer, call_stats = call_llm(client, model, prompt)
+                         ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\Reproduction\WW\algorithms.py", line 33, in call_llm
+    with client.chat.completions.create(
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        model=model,
+        ^^^^^^^^^^^^
+    ...<5 lines>...
+        stream_options={"include_usage": True}
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as response:
+    ^
+  File "C:\Users\华为\AppData\Roaming\Python\Python313\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\华为\AppData\Roaming\Python\Python313\site-packages\openai\resources\chat\completions\completions.py", line 1296, in create
+    return self._post(
+           ~~~~~~~~~~^
+        "/chat/completions",
+        ^^^^^^^^^^^^^^^^^^^^
+    ...<53 lines>...
+        stream_cls=Stream[ChatCompletionChunk],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\华为\AppData\Roaming\Python\Python313\site-packages\openai\_base_client.py", line 1375, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\华为\AppData\Roaming\Python\Python313\site-packages\openai\_base_client.py", line 1148, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - {'error': {'message': "'max_tokens' or 'max_completion_tokens' is too large: 10000. This model's maximum context length is 40960 tokens and your request has 31623 input tokens (10000 > 40960 - 31623). None", 'type': 'BadRequestError', 'param': '', 'code': 400}}

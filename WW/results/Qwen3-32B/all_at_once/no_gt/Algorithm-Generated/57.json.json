@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "57.json",
+        "input_tokens": 3359,
+        "output_tokens": 849,
+        "total_tokens": 4208,
+        "api_calls": 1,
+        "api_latency": 32.083,
+        "answer": "\n\nAgent Name: TextExtraction_Expert  \nStep Number: 1  \nReason for Mistake: The code incorrectly uses exact string matching for qualifications that should be interpreted as any of the listed options (e.g., \"C++, C#, or Fortran experience\"). For example, an applicant with \"C++\" would be marked as missing this qualification because the code does not account for partial matches, leading to an overcount of missing qualifications and an incorrect final result.",
+        "mistake_agent": "TextExtraction_Expert",
+        "mistake_step": 1,
+        "mistake_reason": "The code incorrectly uses exact string matching for qualifications that should be interpreted as any of the listed options (e.g., \"C++, C#, or Fortran experience\"). For example, an applicant with \"C++\" would be marked as missing this qualification because the code does not account for partial matches, leading to an overcount of missing qualifications and an incorrect final result.",
+        "agent_correct": true,
+        "step_correct": false,
+        "start_time": "2026-11-18T10:17:26+08:00",
+        "end_time": "2026-11-18T10:18:09+08:00",
+        "sample_latency": 43.209
+    }
+]

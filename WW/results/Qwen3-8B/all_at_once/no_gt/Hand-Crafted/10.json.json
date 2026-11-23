@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "10.json",
+        "input_tokens": 17270,
+        "output_tokens": 577,
+        "total_tokens": 17847,
+        "api_calls": 1,
+        "api_latency": 42.582,
+        "answer": "\n\nAgent Name: WebSurfer  \nStep Number: 12  \nReason for Mistake: WebSurfer mistakenly visited the Whole Foods Market UK website instead of a Chicago-based location, leading to irrelevant information. This error prevented accurate verification of salad prices in the target area.",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 12,
+        "mistake_reason": "WebSurfer mistakenly visited the Whole Foods Market UK website instead of a Chicago-based location, leading to irrelevant information. This error prevented accurate verification of salad prices in the target area.",
+        "agent_correct": false,
+        "step_correct": false,
+        "start_time": "2026-11-18T18:28:52+08:00",
+        "end_time": "2026-11-18T18:29:38+08:00",
+        "sample_latency": 46.278
+    }
+]

@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "E:\Projects\Reproduction\WW\run.py", line 67, in run_one
+    method(get_client(), model, [item], ground_truth=ground_truth, file=str(output_file))
+  File "E:\Projects\Reproduction\WW\algorithms.py", line 295, in binary_search
+    answer, call_stats = call_llm(client, model, prompt)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Projects\Reproduction\WW\algorithms.py", line 33, in call_llm
+    with client.chat.completions.create(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda3\envs\repro\Lib\site-packages\openai\_utils\_utils.py", line 298, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda3\envs\repro\Lib\site-packages\openai\resources\chat\completions\completions.py", line 1611, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "D:\miniconda3\envs\repro\Lib\site-packages\openai\_base_client.py", line 1474, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\miniconda3\envs\repro\Lib\site-packages\openai\_base_client.py", line 1248, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.BadRequestError: Error code: 400 - This model's maximum context length is 40960 tokens. However, your request has 42025 input tokens. Please reduce the length of the input messages. None

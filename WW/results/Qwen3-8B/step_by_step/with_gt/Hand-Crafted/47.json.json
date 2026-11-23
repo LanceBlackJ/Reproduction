@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "47.json",
+        "mistake_agent": "human",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 287,
+        "output_tokens": 737,
+        "total_tokens": 1024,
+        "api_calls": 1,
+        "api_latency": 26.054,
+        "answer": "\n\n1. Yes  \n2. The answer includes Morocco, which may not have consistently met the 35% GDP savings threshold for every year between 2001 and 2010. Without direct verification of Morocco's annual data during this period, the inclusion of the country could be inaccurate. The answer should ideally be based on confirmed data from the World Bank to ensure all listed countries met the criteria for all years.",
+        "start_time": "2026-11-17T23:27:00+08:00",
+        "end_time": "2026-11-17T23:27:26+08:00",
+        "sample_latency": 26.063
+    }
+]

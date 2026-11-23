@@ -1,0 +1,17 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "61.json",
+        "input_tokens": 4803,
+        "output_tokens": 2173,
+        "total_tokens": 6976,
+        "api_calls": 3,
+        "api_latency": 106.022,
+        "mistake_step": 8,
+        "agent_correct": false,
+        "step_correct": false,
+        "start_time": "2026-11-18T16:32:33+08:00",
+        "end_time": "2026-11-18T16:34:23+08:00",
+        "sample_latency": 109.766
+    }
+]

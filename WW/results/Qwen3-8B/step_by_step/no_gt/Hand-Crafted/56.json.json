@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "56.json",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 4,
+        "mistake_reason": null,
+        "agent_correct": true,
+        "step_correct": true,
+        "input_tokens": 5364,
+        "output_tokens": 2296,
+        "total_tokens": 7660,
+        "api_calls": 5,
+        "api_latency": 102.039,
+        "answer": "\n\n1. Yes  \n2. The WebSurfer's search results do not directly answer the question. The extracted content from the Bing search page includes links to articles about stock splits and historical price charts but lacks specific information about the first year Apple's stock crossed $50 unadjusted for splits. The OCR text also does not mention the exact year, leaving the problem unresolved. A more targeted search or direct access to Google Finance data would be needed to answer the query accurately.",
+        "start_time": "2026-11-17T23:03:52+08:00",
+        "end_time": "2026-11-17T23:05:38+08:00",
+        "sample_latency": 106.434
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "50.json",
+        "mistake_agent": "Orchestrator (thought)",
+        "mistake_step": 6,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 10409,
+        "output_tokens": 800,
+        "total_tokens": 11209,
+        "api_calls": 7,
+        "api_latency": 16.618,
+        "answer": "1. Yes.\n2. Reason: The orchestrator instructs WebSurfer to check five restaurants (Palma, Indochine, Knickerbocker Bar & Grill, Babbo, Lure Fishbar) without first verifying that these restaurants are actually within 1 block of Washington Square Park. The initial search results are from TripAdvisor \"near Washington Square Park\" and are not filtered by the 1-block criterion. Also, these are mostly upscale/dine-in restaurants ($$$), which are unlikely to have vegan mains under $15. The orchestrator should first confirm the precise locations and distances of these candidate restaurants (e.g., via map coordinates or address checks) before spending time on menu analysis, to avoid wasted effort on restaurants that may not meet the location constraint.",
+        "start_time": "2026-11-17T00:06:40+08:00",
+        "end_time": "2026-11-17T00:08:33+08:00",
+        "sample_latency": 112.986
+    }
+]

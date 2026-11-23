@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "30.json",
+        "input_tokens": 157838,
+        "output_tokens": 318,
+        "total_tokens": 158156,
+        "api_calls": 2,
+        "api_latency": 37.898,
+        "answer": "Agent Name: Orchestrator\nStep Number: 1\nReason for Mistake: The Orchestrator's initial plan and subsequent instructions failed to correctly identify that \"Queen Anne\" in the user's question refers to the *Seattle, Washington* neighborhood, not Queen Anne's County, Maryland. This mistake directly led the entire investigation astray, causing the WebSurfer to waste time and resources searching for property records in the wrong stateholistically, ultimately leading to a termination without a correct answer, and then delivering a final answer based on an educated guess without factual support.",
+        "mistake_agent": "Orchestrator",
+        "mistake_step": 1,
+        "mistake_reason": "The Orchestrator's initial plan and subsequent instructions failed to correctly identify that \"Queen Anne\" in the user's question refers to the *Seattle, Washington* neighborhood, not Queen Anne's County, Maryland. This mistake directly led the entire investigation astray, causing the WebSurfer to waste time and resources searching for property records in the wrong stateholistically, ultimately leading to a termination without a correct answer, and then delivering a final answer based on an educated guess without factual support.",
+        "agent_correct": false,
+        "step_correct": false,
+        "start_time": "2026-11-16T23:46:55+08:00",
+        "end_time": "2026-11-16T23:47:40+08:00",
+        "sample_latency": 44.828
+    }
+]

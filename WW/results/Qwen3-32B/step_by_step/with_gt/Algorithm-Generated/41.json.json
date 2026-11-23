@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "41.json",
+        "mistake_agent": "TizinGrammar_Expert",
+        "mistake_step": 0,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 874,
+        "output_tokens": 464,
+        "total_tokens": 1338,
+        "api_calls": 1,
+        "api_latency": 29.401,
+        "answer": "\n\n1. Yes  \n2. The translation \"Maktay mato apple\" contains two errors. First, the direct object \"apples\" should use the accusative form \"Zapple\" instead of the nominative \"apple\". Second, the subject \"I\" should use the nominative form \"Pa\" instead of the accusative \"mato\". The correct sentence structure is Verb (Maktay) + Direct Object (Zapple) + Subject (Pa), resulting in \"Maktay Zapple Pa\".",
+        "start_time": "2026-11-18T11:18:12+08:00",
+        "end_time": "2026-11-18T11:18:42+08:00",
+        "sample_latency": 29.406
+    }
+]

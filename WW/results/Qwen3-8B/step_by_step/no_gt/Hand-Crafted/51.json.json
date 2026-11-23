@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "51.json",
+        "mistake_agent": "Orchestrator (thought)",
+        "mistake_step": 1,
+        "mistake_reason": null,
+        "agent_correct": false,
+        "step_correct": false,
+        "input_tokens": 1769,
+        "output_tokens": 1000,
+        "total_tokens": 2769,
+        "api_calls": 2,
+        "api_latency": 41.943,
+        "answer": "\n\n1. Yes.  \n2. The plan assumes that FileSurfer can \"manually listen to the audio recording\" and extract page numbers, but FileSurfer is described as an agent that handles local files, not as a tool for audio playback or transcription. Since the audio transcript is unavailable and FileSurfer lacks capabilities for audio processing, this step is impractical. The error lies in assuming FileSurfer can perform tasks beyond its defined functionality, which could hinder problem-solving.",
+        "start_time": "2026-11-17T23:02:09+08:00",
+        "end_time": "2026-11-17T23:02:52+08:00",
+        "sample_latency": 42.863
+    }
+]

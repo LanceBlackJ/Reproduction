@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Algorithm-Generated",
+        "file": "73.json",
+        "input_tokens": 1290,
+        "output_tokens": 91,
+        "total_tokens": 1381,
+        "api_calls": 1,
+        "api_latency": 2.109,
+        "answer": "Agent Name: DoctorWhoScript_Expert  \nStep Number: 1  \nReason for Mistake: The DoctorWhoScript_Expert provided the setting as \"INT. CASTLE BEDROOM\" in the first response, but the correct setting from the official script’s first scene heading is \"THE CASTLE.\" The error occurred at the initial provision of the answer, and all subsequent agents incorrectly relied on this wrong information without catching the error.",
+        "mistake_agent": "DoctorWhoScript_Expert",
+        "mistake_step": 1,
+        "mistake_reason": "The DoctorWhoScript_Expert provided the setting as \"INT. CASTLE BEDROOM\" in the first response, but the correct setting from the official script’s first scene heading is \"THE CASTLE.\" The error occurred at the initial provision of the answer, and all subsequent agents incorrectly relied on this wrong information without catching the error.",
+        "agent_correct": false,
+        "step_correct": true,
+        "start_time": "2026-11-16T23:52:04+08:00",
+        "end_time": "2026-11-16T23:52:16+08:00",
+        "sample_latency": 11.497
+    }
+]

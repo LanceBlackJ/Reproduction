@@ -1,0 +1,20 @@
+[
+    {
+        "source": "Hand-Crafted",
+        "file": "34.json",
+        "input_tokens": 4251,
+        "output_tokens": 469,
+        "total_tokens": 4720,
+        "api_calls": 1,
+        "api_latency": 30.042,
+        "answer": "\n\nAgent Name: WebSurfer  \nStep Number: 5  \nReason for Mistake: The WebSurfer agent incorrectly transcribed the name \"Wen Jiabao\" (a former Chinese Premier) as \"Wen Jia Bao\" in the OCR output. This misread led to an incorrect final answer. The actual contributor name from the GitHub issue (e.g., @baranorbart) was not matched to any Chinese leader, but the OCR error created a false positive by altering the correct transliteration. The mistake originated from flawed OCR processing of the search results image.",
+        "mistake_agent": "WebSurfer",
+        "mistake_step": 5,
+        "mistake_reason": "The WebSurfer agent incorrectly transcribed the name \"Wen Jiabao\" (a former Chinese Premier) as \"Wen Jia Bao\" in the OCR output. This misread led to an incorrect final answer. The actual contributor name from the GitHub issue (e.g., @baranorbart) was not matched to any Chinese leader, but the OCR error created a false positive by altering the correct transliteration. The mistake originated from flawed OCR processing of the search results image.",
+        "agent_correct": true,
+        "step_correct": false,
+        "start_time": "2026-11-18T00:58:51+08:00",
+        "end_time": "2026-11-18T00:59:21+08:00",
+        "sample_latency": 30.045
+    }
+]
