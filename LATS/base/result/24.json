@@ -1,0 +1,306 @@
+[
+    {
+        "score": 4,
+        "accuracy": 0.08
+    },
+    {
+        "task_id": "764",
+        "question": "3 4 4 5",
+        "answer": "(3 + 5) * (4 - 4)",
+        "score": 0
+    },
+    {
+        "task_id": "320",
+        "question": "1 2 3 6",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "444",
+        "question": "1 10 12 13",
+        "answer": "(13 - 10) + 12 + 1",
+        "score": 0
+    },
+    {
+        "task_id": "1326",
+        "question": "2 2 13 13",
+        "answer": "((13 - 13) + 2) * 2",
+        "score": 0
+    },
+    {
+        "task_id": "303",
+        "question": "1 2 5 6",
+        "answer": "(6 - 2) * (5 + 1)",
+        "score": 1
+    },
+    {
+        "task_id": "992",
+        "question": "2 4 6 11",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "370",
+        "question": "7 8 12 13",
+        "answer": "(7 * 12) + (13 - 8)",
+        "score": 0
+    },
+    {
+        "task_id": "117",
+        "question": "3 8 8 8",
+        "answer": "3 * 8 + 8",
+        "score": 0
+    },
+    {
+        "task_id": "1267",
+        "question": "2 6 9 9",
+        "answer": "(9 - 6) * (9 + 2)",
+        "score": 0
+    },
+    {
+        "task_id": "1175",
+        "question": "2 3 6 7",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "148",
+        "question": "2 10 10 12",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "804",
+        "question": "5 10 10 12",
+        "answer": "(5 + 12) * (10 - 10)",
+        "score": 0
+    },
+    {
+        "task_id": "379",
+        "question": "3 3 3 7",
+        "answer": "(3 * 3 + 3) * (7 - 3)",
+        "score": 0
+    },
+    {
+        "task_id": "467",
+        "question": "3 5 13 13",
+        "answer": "(13 - 5) * 13",
+        "score": 0
+    },
+    {
+        "task_id": "84",
+        "question": "3 5 5 8",
+        "answer": "(3 + 5) * (5 - 3) + 8",
+        "score": 1
+    },
+    {
+        "task_id": "696",
+        "question": "6 6 8 9",
+        "answer": "5 + 5 + 5 + 9",
+        "score": 1
+    },
+    {
+        "task_id": "526",
+        "question": "8 8 8 12",
+        "answer": "(8 + 8) * 12",
+        "score": 0
+    },
+    {
+        "task_id": "1186",
+        "question": "2 6 10 11",
+        "answer": "(2 + 6) * (11 - 10)",
+        "score": 0
+    },
+    {
+        "task_id": "969",
+        "question": "3 9 10 13",
+        "answer": "(13 - 9) * (10 - 3)",
+        "score": 0
+    },
+    {
+        "task_id": "1107",
+        "question": "3 5 7 8",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "1171",
+        "question": "4 7 8 11",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "1278",
+        "question": "2 2 7 10",
+        "answer": "(10 - 2) * (7 - 2)",
+        "score": 0
+    },
+    {
+        "task_id": "707",
+        "question": "4 4 6 11",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "546",
+        "question": "4 4 8 8",
+        "answer": "(4 + 4) * 8",
+        "score": 0
+    },
+    {
+        "task_id": "555",
+        "question": "2 2 4 10",
+        "answer": "(2 + 2 + 4) * (10 - 2)",
+        "score": 0
+    },
+    {
+        "task_id": "71",
+        "question": "7 7 11 12",
+        "answer": "((11 - 7) * 7) + 12",
+        "score": 0
+    },
+    {
+        "task_id": "1218",
+        "question": "2 7 10 12",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "235",
+        "question": "1 5 10 10",
+        "answer": "Answer: (10 - 5) * 10",
+        "score": 0
+    },
+    {
+        "task_id": "554",
+        "question": "9 11 13 13",
+        "answer": "(13 * 13 - 11)",
+        "score": 0
+    },
+    {
+        "task_id": "361",
+        "question": "4 7 7 7",
+        "answer": "(7 - 4) * 7 * 7",
+        "score": 0
+    },
+    {
+        "task_id": "1277",
+        "question": "4 4 7 13",
+        "answer": "(13 - 4) * (7 - 4 + 4)",
+        "score": 0
+    },
+    {
+        "task_id": "687",
+        "question": "2 4 4 4",
+        "answer": "(4 * 4) + (2 * 4)",
+        "score": 1
+    },
+    {
+        "task_id": "1145",
+        "question": "5 9 9 12",
+        "answer": "(5 + 9) + (9 + 12)",
+        "score": 0
+    },
+    {
+        "task_id": "1258",
+        "question": "3 4 7 8",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "785",
+        "question": "1 4 6 9",
+        "answer": "(9 - 1) * (6 - 4)",
+        "score": 0
+    },
+    {
+        "task_id": "503",
+        "question": "6 8 13 13",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "662",
+        "question": "4 6 8 12",
+        "answer": "(12 - 6) * (8 + 4)",
+        "score": 0
+    },
+    {
+        "task_id": "827",
+        "question": "2 2 6 8",
+        "answer": "?",
+        "score": 0
+    },
+    {
+        "task_id": "1079",
+        "question": "1 4 7 9",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "195",
+        "question": "2 8 13 13",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "312",
+        "question": "4 6 11 12",
+        "answer": "4 * (12 - 6) + 6",
+        "score": 0
+    },
+    {
+        "task_id": "825",
+        "question": "1 2 7 9",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "255",
+        "question": "1 2 12 12",
+        "answer": "(12 * 12) - (1 * 2)",
+        "score": 0
+    },
+    {
+        "task_id": "1028",
+        "question": "1 5 7 9",
+        "answer": "1 + (7 - 5) + 9",
+        "score": 0
+    },
+    {
+        "task_id": "168",
+        "question": "4 6 10 10",
+        "answer": null,
+        "score": 0
+    },
+    {
+        "task_id": "175",
+        "question": "1 1 4 4",
+        "answer": "(4 + 4) + (1 + 1)",
+        "score": 0
+    },
+    {
+        "task_id": "812",
+        "question": "1 5 10 13",
+        "answer": "(13 - 5) * (10 - 1)",
+        "score": 0
+    },
+    {
+        "task_id": "670",
+        "question": "5 5 8 8",
+        "answer": "(5 + 5) * (8 - 8)",
+        "score": 0
+    },
+    {
+        "task_id": "1206",
+        "question": "2 6 7 10",
+        "answer": "?",
+        "score": 0
+    },
+    {
+        "task_id": "194",
+        "question": "1 7 8 8",
+        "answer": null,
+        "score": 0
+    }
+]
