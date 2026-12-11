@@ -1,0 +1,45 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_97
+Observation:  WebShop 
+Instruction: 
+looking for light weight fitbit versa bands for men women also choose size large, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[light weight fitbit versa bands large size]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08GL27R1X]
+Sport Bands Compatible with Fitbit Versa 2 / Versa/Versa Lite Bands for Women Men,Breathable Sport Replacement Wristbands Small Large 
+$6.99 
+[B09CLBDTWZ]
+8 Pack Silicone Bands Compatible with Fitbit Versa 3 Bands and Fitbit Sense Bands, Classic Soft Sport Bands Replacement Wristbands for Fitbit Sense/Versa 3 Smart Watch Women Men (Large, 8 Pack C) 
+$12.74 
+[B08KSXFBHT]
+Metal Bands Compatible with Fitbit Versa 3 / Fitbit Sense, Stainless Steel Band Solid Strap Wristband Replacement Band Bracelet Accessories for Fitbit Sense/Versa 3 Smart Watch Men Women (Black) 
+$15.99 
+
+Step 2
+Action:  click[B08GL27R1X]
+Obvervation:  [Back to Search]
+[< Prev]
+color [black][nave][red][rose][slate][teal][khaki]
+size [small][large]
+Sport Bands Compatible with Fitbit Versa 2 / Versa/Versa Lite Bands for Women Men,Breathable Sport Replacement Wristbands Small Large 
+Price: $6.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[large]
+Obvervation:  You have clicked large.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

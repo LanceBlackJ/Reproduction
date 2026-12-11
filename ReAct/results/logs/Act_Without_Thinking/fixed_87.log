@@ -1,0 +1,49 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_87
+Observation:  WebShop 
+Instruction: 
+i want yellow machine washable batmerry summer bright decorative pillow covers, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[yellow machine washable batmerry summer bright decorative pillow covers]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B0824CBD9P]
+Batmerry Summer Bright Decorative Pillow Covers,16 x 16 Inch Bright Summer Stripes On Sunshine Yellow Double Sided Throw Pillow Covers Sofa Cushion Cover Square 16 Inches(Set of 2) 
+$14.99 
+[B0824BVCJ3]
+Batmerry Summer Floral Decorative Pillow Covers, 22 x 22 Inch Red Floral with Original Summer Flowers Watercolor Yellow Double Sided Throw Pillow Covers Sofa Cushion Cover Square 22 Inches(Set of 2) 
+$19.99 
+[B07KVC1ZXZ]
+Batmerry Spring Pillows Decorative Throw Pillow Covers 18x18 Inch Set of 2, Yellow Flowers Purple Leaves Sketch Double Sided Square Pillow Cases Pillowcase Sofa Cushion 
+$17.97 
+
+Step 2
+Action:  click[B0824CBD9P]
+Obvervation:  [Back to Search]
+[< Prev]
+size [16 x 16 inches][18 x 18 inches][20 x 20 inches][22 x 22 inches]
+color [champagne gold][color yellow][sunshine yellow][beach blue][carp white][coconut tree orange][flowers yellow][forest snow scene orange][heart black][human skeletons black][plaid green][polka dots black white][polka dots flower black][stone brown][vase bowl purple][vase branches pink][polka dots black orange]
+Batmerry Summer Bright Decorative Pillow Covers,16 x 16 Inch Bright Summer Stripes On Sunshine Yellow Double Sided Throw Pillow Covers Sofa Cushion Cover Square 16 Inches(Set of 2) 
+Price: $14.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[sunshine yellow]
+Obvervation:  You have clicked sunshine yellow.
+
+Step 4
+Action:  click[16 x 16 inches]
+Obvervation:  You have clicked 16 x 16 inches.
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

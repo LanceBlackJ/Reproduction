@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_91
+Observation:  WebShop 
+Instruction: 
+im looking for a earbud headphones for stereo sound quality of style je-04b which will be more comfortable for me to use without disturbing others , and price lower than 60.00 dollars 
+[Search]
+
+Step 1
+Action:  search[earbud headphones stereo sound quality je-04b price < 60.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09743DFJC]
+Jinpei Cute Panda Wireless Earphones, Waterproof, Noise Cancelling in-Ear erbuds, TWS Stereo Headphones, Built in mic Headset Premium Sound with deep Bass 
+$39.9 
+[B097445J5R]
+Jinpei Cute Pink cat Wireless Earphones, Waterproof, Noise Cancelling in-Ear erbuds, TWS Stereo Headphones, Built in mic Headset Premium Sound with deep bass 
+$39.9 
+[B07R9J6SY2]
+HONGZAN Bulk Earbuds for Classroom 100 Pack, Wholesale Earbuds Headphones Earphones for Kids, Individually Bagged, Perfect for School, Library, Computer Lab, Museums, Students and Adult (Black) 
+$79.95 
+
+Step 2
+Action:  click[B09743DFJC]
+Obvervation:  [Back to Search]
+[< Prev]
+style [je-01b][je-02b][je-03b][je-04b][je-05b]
+Jinpei Cute Panda Wireless Earphones, Waterproof, Noise Cancelling in-Ear erbuds, TWS Stereo Headphones, Built in mic Headset Premium Sound with deep Bass 
+Price: $39.9 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[je-04b]
+Obvervation:  You have clicked je-04b.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

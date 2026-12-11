@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_73
+Observation:  WebShop 
+Instruction: 
+find me the fomiyes 4pcs silicone travel bottles that are easy to carry, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[Fomiyes 4pcs Silicone Travel Bottles]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09MVLWSVX]
+FOMIYES Silicone Leakproof Travel Bottles 4Pcs Portable Makeup Squeeze Tube Empty Refillable Cosmetic Container with Flip Cap for Lotion Shampoo Facial Cleanser 
+$20.39 
+[B09NDJV2R6]
+FOMIYES 4pcs Travel Bottles Silicone Empty Bottle Refillable Travel Containers Shampoo Conditioner Squeezable Bottles Cosmetic Storage Holder for Indoor Outdoor 
+$25.59 
+[B09GFG36SF]
+FOMIYES 4pcs Travel Lotion Bottle Hand Solution Bottle Leakproof Shower Gel Sub Bottling Tube Squeeze Container Refillable Empty Cosmetic Bottles for Liquids Cream Home Trip 
+$19.09 
+
+Step 2
+Action:  click[B09MVLWSVX]
+Obvervation:  [Back to Search]
+[< Prev]
+FOMIYES Silicone Leakproof Travel Bottles 4Pcs Portable Makeup Squeeze Tube Empty Refillable Cosmetic Container with Flip Cap for Lotion Shampoo Facial Cleanser 
+Price: $20.39 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

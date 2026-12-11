@@ -1,0 +1,75 @@
+
+========== New Attempt ==========
+Method: ReAct_Without_Thinking
+Task: fixed_79
+Observation:  WebShop 
+Instruction: 
+i would like to get a 24 pack of 7.5 ounce bottles of non-gmo classic tonic, and price lower than 60.00 dollars 
+[Search]
+
+Step 1
+Action:  search[24 pack 7.5 ounce non-gmo classic tonic]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B087CYM49L]
+Q Mixers Hibiscus Ginger Beer, Premium Ginger Beer: Real Ingredients & Less Sweet, 7.5 Fl oz, 24 Cans 
+$23.94 
+[B09PMGS3X4]
+Q Mixers Margarita Mix Premium Mixers: Real Ingredients, 7.5 Fl Oz, 24 Cans 
+$32.96 
+[B012BMYFXW]
+Garden of Flavor, Organic Cold Pressed Juice, Turmeric Tonic Flavor, 16 Ounce, Pack of 6 
+$65.0 
+
+Step 2
+Action:  think[None of the results are for a 24 pack of 7.5 ounce bottles of non-gmo classic tonic. I should try a different search term.]
+Obvervation:  OK.
+
+Step 3
+Action:  search[24 pack 7.5 ounce non-gmo tonic water]
+Obvervation:  Invalid action!
+
+Step 4
+Action:  search[24 pack 7.5 ounce tonic water non-gmo]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  search[24 pack 7.5 ounce tonic water]
+Obvervation:  Invalid action!
+
+Step 6
+Action:  search[24 pack 7.5 ounce tonic]
+Obvervation:  Invalid action!
+
+Step 7
+Action:  search[24 pack tonic water 7.5 ounce]
+Obvervation:  Invalid action!
+
+Step 8
+Action:  search[24 pack tonic water]
+Obvervation:  Invalid action!
+
+Step 9
+Action:  search[7.5 ounce tonic water 24 pack]
+Obvervation:  Invalid action!
+
+Step 10
+Action:  search[tonic water 24 pack 7.5 ounce]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  search[tonic water 24 pack]
+Obvervation:  Invalid action!
+
+Step 12
+Action:  search[tonic water 7.5 ounce 24 pack]
+Obvervation:  Invalid action!
+
+Step 13
+Action:  search[tonic water 24 pack 7.5 ounce non-gmo]
+Obvervation:  Invalid action!
+
+Step 14
+Action:  search[tonic water 24 pack non-gmo]
+Obvervation:  Invalid action!

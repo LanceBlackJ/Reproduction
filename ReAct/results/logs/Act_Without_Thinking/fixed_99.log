@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_99
+Observation:  WebShop 
+Instruction: 
+i would like to buy a 14 inch rose gold throw pillow cover for my living room, and price lower than 60.00 dollars 
+[Search]
+
+Step 1
+Action:  search[14 inch rose gold throw pillow cover]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B072ZTFBYX]
+JWH Purple Throw Pillow Covers Aesthetic 3D Flower Accent Pillow Cases Pillowcase Cute Rose Decorative Cushion Cases Rectangle Sweet Home Sofa Couch Farmhouse Decor Shams Hidden Zipper 12x20 Inch 
+$21.97 
+[B07TH8F8PR]
+LiiZee Pack of 2 Magic Reversible Sequin Throw Pillow Covers Decorative Square Cushion Cover Pillow Case, 16 x 16 Inch (Silver & Rose Gold) 
+$16.99 
+[B0823Q8DX7]
+2PCS Pack Full Sequin Decorative Pillow Cover 12X20" Matte Champagne Light Gold 2-tone Reversible Sequins Glitter Mermaid Throw Pillows Cushion Cover for Couch Bed Sofa Party Christmas Holiday Kids 
+$15.79 
+
+Step 2
+Action:  click[B07TH8F8PR]
+Obvervation:  [Back to Search]
+[< Prev]
+color [rose gold & white][silver & hot pink][silver & rose gold]
+LiiZee Pack of 2 Magic Reversible Sequin Throw Pillow Covers Decorative Square Cushion Cover Pillow Case, 16 x 16 Inch (Silver & Rose Gold) 
+Price: $16.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[silver & rose gold]
+Obvervation:  You have clicked silver & rose gold.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

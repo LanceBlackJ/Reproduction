@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_29
+Observation:  WebShop 
+Instruction: 
+i need a long lasting fragrance gift set for women, and price lower than 80.00 dollars 
+[Search]
+
+Step 1
+Action:  search[long lasting fragrance gift set for women price < 80.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09JBD8LHW]
+Amazing 3 Piece Gift Set Eau De Parfum, Fragrance For Women - Daywear, Casual Daily Cologne Set with Deluxe Suede Pouch- 3.4 Oz Bottle, 2.7 Oz Body Lotion, .33 Oz Mini EDP- Ideal EDP Beauty Gift for Holiday, Birthday, Anniversary 
+$27.99 
+[B08LYG5G41]
+New Crystal- Eau De Parfum Spray Perfume, Fragrance For Women- Daywear, Casual Daily Cologne Set with Deluxe Suede Pouch- 3.4 Oz Bottle- Ideal EDP Beauty Gift for Birthday, Anniversary 
+$15.99 
+[B084F9SHPW]
+Colour Me Neon Pink - Fragrance for Women - Gift Set, by Milton-Lloyd 
+$32.0 
+
+Step 2
+Action:  click[B09JBD8LHW]
+Obvervation:  [Back to Search]
+[< Prev]
+Amazing 3 Piece Gift Set Eau De Parfum, Fragrance For Women - Daywear, Casual Daily Cologne Set with Deluxe Suede Pouch- 3.4 Oz Bottle, 2.7 Oz Body Lotion, .33 Oz Mini EDP- Ideal EDP Beauty Gift for Holiday, Birthday, Anniversary 
+Price: $27.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

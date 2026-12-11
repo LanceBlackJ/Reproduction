@@ -1,0 +1,45 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_79
+Observation:  WebShop 
+Instruction: 
+i would like to get a 24 pack of 7.5 ounce bottles of non-gmo classic tonic, and price lower than 60.00 dollars 
+[Search]
+
+Step 1
+Action:  search[24 pack 7.5 ounce non-gmo classic tonic]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B087CYM49L]
+Q Mixers Hibiscus Ginger Beer, Premium Ginger Beer: Real Ingredients & Less Sweet, 7.5 Fl oz, 24 Cans 
+$23.94 
+[B09PMGS3X4]
+Q Mixers Margarita Mix Premium Mixers: Real Ingredients, 7.5 Fl Oz, 24 Cans 
+$32.96 
+[B012BMYFXW]
+Garden of Flavor, Organic Cold Pressed Juice, Turmeric Tonic Flavor, 16 Ounce, Pack of 6 
+$65.0 
+
+Step 2
+Action:  click[B087CYM49L]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [club soda][ginger beer][tonic][light tonic][classic tonic][elderflower tonic][ginger ale][grapefruit][hibiscus ginger beer][kola][light ginger beer][variety pack tonic][bloody mary mix][margarita mix][tropical ginger beer]
+size [6.7 fl oz (pack of 24)][6.7 fluid ounces (pack 24)][7.5 fl oz (pack of 24)][7.5 fluid ounces (pack 24)][7.5 fluid ounces (pack of 24)]
+Q Mixers Hibiscus Ginger Beer, Premium Ginger Beer: Real Ingredients & Less Sweet, 7.5 Fl oz, 24 Cans 
+Price: $23.94 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[7.5 fl oz (pack of 24)]
+Obvervation:  You have clicked 7.5 fl oz (pack of 24).
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.75

@@ -1,0 +1,133 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_72
+Observation:  WebShop 
+Instruction: 
+i am looking for easy spirit traveltime529 mule shoes with arch support, rubber soles and in size 7.5 wide, and price lower than 140.00 dollars 
+[Search]
+
+Step 1
+Action:  search[easy spirit traveltime529 mule shoes arch support rubber soles size 7.5 wide]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09KTV71R2]
+Easy Spirit Women's Traveltime529 Mule 
+$64.99 to $132.99 
+[B09PPPQRKF]
+Easy Spirit Women's Traveltime588 Mule 
+$47.12 to $138.88 
+[B07T8K6JNN]
+Easy Spirit Women's TRAVELTIME385 Mule, Green 310, 8.5 X-Wide 
+$64.77 
+
+Step 2
+Action:  click[B09KTV71R2]
+Obvervation:  [Back to Search]
+[< Prev]
+size [5][5.5][6][6 narrow][6 wide][6 x-wide][6.5][6.5 narrow][6.5 wide][6.5 x-wide][7][7 narrow][7 wide][7 x-wide][7.5][7.5 narrow][7.5 wide][7.5 x-wide][8][8 narrow][8 wide][8 x-wide][8.5][8.5 narrow][8.5 wide][8.5 x-wide][9][9 narrow][9 wide][9 x-wide][9.5][9.5 narrow][9.5 wide][9.5 x-wide][10][10 narrow][10 wide][10 x-wide][10.5][11][11 narrow][11 wide][11 x-wide][12][12 wide]
+Easy Spirit Women's Traveltime529 Mule 
+Price: $64.99 to $132.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[7.5 wide]
+Obvervation:  You have clicked 7.5 wide.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_72
+Observation:  WebShop 
+Instruction: 
+i am looking for easy spirit traveltime529 mule shoes with arch support, rubber soles and in size 7.5 wide, and price lower than 140.00 dollars 
+[Search]
+
+Step 1
+Action:  search[easy spirit traveltime529 mule shoes arch support rubber soles size 7.5 wide]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09KTV71R2]
+Easy Spirit Women's Traveltime529 Mule 
+$64.99 to $132.99 
+[B09PPPQRKF]
+Easy Spirit Women's Traveltime588 Mule 
+$47.12 to $138.88 
+[B07T8K6JNN]
+Easy Spirit Women's TRAVELTIME385 Mule, Green 310, 8.5 X-Wide 
+$64.77 
+
+Step 2
+Action:  click[B09KTV71R2]
+Obvervation:  [Back to Search]
+[< Prev]
+size [5][5.5][6][6 narrow][6 wide][6 x-wide][6.5][6.5 narrow][6.5 wide][6.5 x-wide][7][7 narrow][7 wide][7 x-wide][7.5][7.5 narrow][7.5 wide][7.5 x-wide][8][8 narrow][8 wide][8 x-wide][8.5][8.5 narrow][8.5 wide][8.5 x-wide][9][9 narrow][9 wide][9 x-wide][9.5][9.5 narrow][9.5 wide][9.5 x-wide][10][10 narrow][10 wide][10 x-wide][10.5][11][11 narrow][11 wide][11 x-wide][12][12 wide]
+Easy Spirit Women's Traveltime529 Mule 
+Price: $64.99 to $132.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[7.5 wide]
+Obvervation:  You have clicked 7.5 wide.
+
+Step 4
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+The Traveltime clogs are perfect for walking and light activity. These comfort shoes are easy to slip on and off, plus their removable sock liners absorb shock and provide superior arch support for comfort all-day, into-the-evening. Traveltime is one of E 
+
+Step 5
+Action:  click[Features]
+Obvervation:  Invalid action!
+
+Step 6
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for easy spirit traveltime529 mule shoes with arch support, rubber soles and in size 7.5 wide, and price lower than 140.00 dollars 
+[Search]
+
+Step 7
+Action:  click[B09KTV71R2]
+Obvervation:  Invalid action!
+
+Step 8
+Action:  click[7.5 wide]
+Obvervation:  Invalid action!
+
+Step 9
+Action:  click[B09KTV71R2]
+Obvervation:  Invalid action!
+
+Step 10
+Action:  click[7.5 wide]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  click[B09KTV71R2]
+Obvervation:  Invalid action!
+
+Step 12
+Action:  click[7.5 wide]
+Obvervation:  Invalid action!
+
+Step 13
+Action:  click[B09KTV71R2]
+Obvervation:  Invalid action!
+
+Step 14
+Action:  click[7.5 wide]
+Obvervation:  Invalid action!

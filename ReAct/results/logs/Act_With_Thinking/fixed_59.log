@@ -1,0 +1,309 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_59
+Observation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 1
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 2
+Action:  click[B08WLCK9QF]
+Obvervation:  [Back to Search]
+[< Prev]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+Price: $19.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+Paskesz Thinny Mini Pretzel Flats 7 servings per container - Serving size about 15 pretzels   Ingredients: unbleached wheat flour (gluten), sesame seeds, black caraway seeds, palm oil, organic cane sugar, barley malt extract (gluten), sea salt, dehydrated onion, dehydrated garlic, soy lecithin, baking soda, flavored oils (garlic oil, onion oil), rosemary extract (antioxidant). Allergen Information: Contains wheat (gluten), soy. May contain sesame seeds. Nutrition: All natural, no artificial flavors or colors, non-GMO, low fat Kosher certification: Badatz Eida Hachareidit of Jerusalem 
+
+Step 4
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 5
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 6
+Action:  click[B00LR5ONM8]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [mini benzel twist][tom sturgis little ones][cajun hot sesame stick][cheddar-cheese][chedder sesame stick][chedder toasted corn][cheesy garlic sesame sticks][chocolate graham pretzel][cinnamon sugar pretzels][corn chips with flax seeds][everything sesame stick][fat free waffle pretzels][garlic bagel chips][garlic sesame stick][honey cinnamon graham pretzel][honey graham pretzels][honey mustard nuggets][honey mustard pretzel bits][honey roasted mini sesame chips][honey roasted pineapple habanero sesame ...][honey roasted sesame stick][honey wheat pretzel braid][hot & spicy sesame sticks][maple & bacon sesame sticks][micromini pretzels][multiseed mini chip][oat bran nuggets][oat bran sesame stick][roasted pepper sesame stick][sea salt bagel chips][seasoned rye bagel chips][sesame stick][sour cream & onion sesame sticks][sour dough nuggets][thick sticks][thin sticks][toasted corn][honey mustard and onion sesame chip][whole wheat sticks][seasoned rye][wild rice sticks][pretzel balls regular]
+size [1 pound][1 pound (pack of 1)][1 pound (pack of 2)][2 pound][2 pound (pack of 1)][2 pound (pack of 2)][2 pound (pack of 4)][8 ounce (pack of 2)][8 ounce (pack of 4)]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+Price: $16.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 7
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+High-quality all-natural ingredients including expeller pressed oils - and no artificial flavors or colors - in their exceptional snacks. The classic flavor of Sour Cream & Onion Sesame Sticks is made exceptional with non-GMO ingredients for nutritious, delicious snacking! 
+
+Step 8
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 9
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 10
+Action:  click[Next >]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  click[B00LR5ONM8]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [mini benzel twist][tom sturgis little ones][cajun hot sesame stick][cheddar-cheese][chedder sesame stick][chedder toasted corn][cheesy garlic sesame sticks][chocolate graham pretzel][cinnamon sugar pretzels][corn chips with flax seeds][everything sesame stick][fat free waffle pretzels][garlic bagel chips][garlic sesame stick][honey cinnamon graham pretzel][honey graham pretzels][honey mustard nuggets][honey mustard pretzel bits][honey roasted mini sesame chips][honey roasted pineapple habanero sesame ...][honey roasted sesame stick][honey wheat pretzel braid][hot & spicy sesame sticks][maple & bacon sesame sticks][micromini pretzels][multiseed mini chip][oat bran nuggets][oat bran sesame stick][roasted pepper sesame stick][sea salt bagel chips][seasoned rye bagel chips][sesame stick][sour cream & onion sesame sticks][sour dough nuggets][thick sticks][thin sticks][toasted corn][honey mustard and onion sesame chip][whole wheat sticks][seasoned rye][wild rice sticks][pretzel balls regular]
+size [1 pound][1 pound (pack of 1)][1 pound (pack of 2)][2 pound][2 pound (pack of 1)][2 pound (pack of 2)][2 pound (pack of 4)][8 ounce (pack of 2)][8 ounce (pack of 4)]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+Price: $16.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 12
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 13
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 14
+Action:  click[B08WLCK9QF]
+Obvervation:  [Back to Search]
+[< Prev]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+Price: $19.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_59
+Observation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 1
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 2
+Action:  click[B08WLCK9QF]
+Obvervation:  [Back to Search]
+[< Prev]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+Price: $19.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+Paskesz Thinny Mini Pretzel Flats 7 servings per container - Serving size about 15 pretzels   Ingredients: unbleached wheat flour (gluten), sesame seeds, black caraway seeds, palm oil, organic cane sugar, barley malt extract (gluten), sea salt, dehydrated onion, dehydrated garlic, soy lecithin, baking soda, flavored oils (garlic oil, onion oil), rosemary extract (antioxidant). Allergen Information: Contains wheat (gluten), soy. May contain sesame seeds. Nutrition: All natural, no artificial flavors or colors, non-GMO, low fat Kosher certification: Badatz Eida Hachareidit of Jerusalem 
+
+Step 4
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 5
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 6
+Action:  click[B00LR5ONM8]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [mini benzel twist][tom sturgis little ones][cajun hot sesame stick][cheddar-cheese][chedder sesame stick][chedder toasted corn][cheesy garlic sesame sticks][chocolate graham pretzel][cinnamon sugar pretzels][corn chips with flax seeds][everything sesame stick][fat free waffle pretzels][garlic bagel chips][garlic sesame stick][honey cinnamon graham pretzel][honey graham pretzels][honey mustard nuggets][honey mustard pretzel bits][honey roasted mini sesame chips][honey roasted pineapple habanero sesame ...][honey roasted sesame stick][honey wheat pretzel braid][hot & spicy sesame sticks][maple & bacon sesame sticks][micromini pretzels][multiseed mini chip][oat bran nuggets][oat bran sesame stick][roasted pepper sesame stick][sea salt bagel chips][seasoned rye bagel chips][sesame stick][sour cream & onion sesame sticks][sour dough nuggets][thick sticks][thin sticks][toasted corn][honey mustard and onion sesame chip][whole wheat sticks][seasoned rye][wild rice sticks][pretzel balls regular]
+size [1 pound][1 pound (pack of 1)][1 pound (pack of 2)][2 pound][2 pound (pack of 1)][2 pound (pack of 2)][2 pound (pack of 4)][8 ounce (pack of 2)][8 ounce (pack of 4)]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+Price: $16.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 7
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+High-quality all-natural ingredients including expeller pressed oils - and no artificial flavors or colors - in their exceptional snacks. The classic flavor of Sour Cream & Onion Sesame Sticks is made exceptional with non-GMO ingredients for nutritious, delicious snacking! 
+
+Step 8
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 9
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 10
+Action:  click[Next >]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]
+
+Step 12
+Action:  search[non gmo sesame pretzels 12 pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B00LR5ONM8]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+$16.99 
+[B08WLCK9QF]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Everything) 
+$19.95 
+[B08WLC1NTT]
+Thinny Mini Pretzel Flats - Natural Flat Pretzels, Low Fat, Non-GMO - 7 Oz, 4 Pack (Sea Salt) 
+$19.95 
+
+Step 13
+Action:  click[B00LR5ONM8]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [mini benzel twist][tom sturgis little ones][cajun hot sesame stick][cheddar-cheese][chedder sesame stick][chedder toasted corn][cheesy garlic sesame sticks][chocolate graham pretzel][cinnamon sugar pretzels][corn chips with flax seeds][everything sesame stick][fat free waffle pretzels][garlic bagel chips][garlic sesame stick][honey cinnamon graham pretzel][honey graham pretzels][honey mustard nuggets][honey mustard pretzel bits][honey roasted mini sesame chips][honey roasted pineapple habanero sesame ...][honey roasted sesame stick][honey wheat pretzel braid][hot & spicy sesame sticks][maple & bacon sesame sticks][micromini pretzels][multiseed mini chip][oat bran nuggets][oat bran sesame stick][roasted pepper sesame stick][sea salt bagel chips][seasoned rye bagel chips][sesame stick][sour cream & onion sesame sticks][sour dough nuggets][thick sticks][thin sticks][toasted corn][honey mustard and onion sesame chip][whole wheat sticks][seasoned rye][wild rice sticks][pretzel balls regular]
+size [1 pound][1 pound (pack of 1)][1 pound (pack of 2)][2 pound][2 pound (pack of 1)][2 pound (pack of 2)][2 pound (pack of 4)][8 ounce (pack of 2)][8 ounce (pack of 4)]
+Snacks (Sour Cream & Onion Sesame Sticks, 2 LB) 
+Price: $16.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 14
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am looking for non gmo sesame pretzels that come in a 12 pack, and price lower than 140.00 dollars 
+[Search]

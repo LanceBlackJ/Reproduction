@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_57
+Observation:  WebShop 
+Instruction: 
+i need some kosher sea salt, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[kosher sea salt price < 40.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B088G1K5ZQ]
+Cris-Sal Gourmet Kosher Sea Salt, Coarse Diamond Crystal Full Flavor Natural Grain Salt, Great for Cooking, Table Seasoning Recipes, Finishing and More, Pantry Friendly, 17.63 Oz (Pack of 1) 
+$6.99 
+[B002OI9U9I]
+Sabatino Tartufi Truffle Salt Seasoning, All Natural Gourmet Truffle Salt, Sicilian Sea Salt,Kosher, Non-Gmo Project Certified, 4 oz 
+$11.39 
+[B013YOL2VO]
+Sriracha Sea Salt - Kosher Certified Gourmet Seasoning - Pure Pacific Flake Indulgence - The Perfect Combination Of Sea Salt, Sriracha Hot Sauce, & Habanero - Packaged & Made in The USA 
+$12.09 
+
+Step 2
+Action:  click[B088G1K5ZQ]
+Obvervation:  [Back to Search]
+[< Prev]
+size [1.1 pound (pack of 1)][pack of 2]
+Cris-Sal Gourmet Kosher Sea Salt, Coarse Diamond Crystal Full Flavor Natural Grain Salt, Great for Cooking, Table Seasoning Recipes, Finishing and More, Pantry Friendly, 17.63 Oz (Pack of 1) 
+Price: $6.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[1.1 pound (pack of 1)]
+Obvervation:  You have clicked 1.1 pound (pack of 1).
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_19
+Observation:  WebShop 
+Instruction: 
+i am looking for a high power sound column subwoofer, that uses bluetooth and is also a 3d surround sound system, and price lower than 650.00 dollars 
+[Search]
+
+Step 1
+Action:  search[high power sound column subwoofer bluetooth 3d surround sound price < 650.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08SL7LRRQ]
+M580 Bluetooth Speaker subwoofer Portable Small 3D Surround Sound Dual Speaker high Volume Speaker(Black)，use Scene: Home, Office, Outdoor, Sports 
+$220.0 
+[B09R1BNV3K]
+XZJJZ High Power Portable Bluetooth Speaker Home Theater Wireless Column Subwoofer Power Bank Music Center (Color : Bare Metal, Size : 240x92x82MM) 
+$100.0 
+[B09SHZQBNT]
+FSYSM 150W Home TV Theater Soundbar Bluetooth Speaker Wireless SoundBar 3D Stereo Column Subwoofer with Remote Contro 
+$1396.53 
+
+Step 2
+Action:  click[B08SL7LRRQ]
+Obvervation:  [Back to Search]
+[< Prev]
+M580 Bluetooth Speaker subwoofer Portable Small 3D Surround Sound Dual Speaker high Volume Speaker(Black)，use Scene: Home, Office, Outdoor, Sports 
+Price: $220.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

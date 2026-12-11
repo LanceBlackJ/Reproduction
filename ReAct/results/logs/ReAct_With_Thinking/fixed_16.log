@@ -1,0 +1,49 @@
+
+========== New Attempt ==========
+Method: ReAct_With_Thinking
+Task: fixed_16
+Observation:  WebShop 
+Instruction: 
+i'm looking for lead free luxury scented candle which last for 25+ hours, it should be in tin voyager, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[lead free luxury scented candle 25+ hours tin voyager]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B091D87QMM]
+Mer Sea Luxury Scented Candle in Tin - Voyager, 25 Hour Burn 
+$12.0 
+[B093WB62G4]
+Ornite Luxury Candle Gift Set | Jasmine, Lavender, Sandalwood & Cinnamon Scented 4.4Oz Pure 100% Soy Wax Decorative Luxury for Home & Outdoor Aromatherapy Stress Relief Fragrance Relaxation for her 
+$16.59 
+[B086BP123T]
+Mrs. Meyer's Clean Day Scented Soy Tin Candle, 12 Hour Burn Time, Made with Soy Wax and Essential Oils, Peony, 2.9 oz 
+$4.49 
+
+Step 2
+Action:  click[B091D87QMM]
+Obvervation:  [Back to Search]
+[< Prev]
+scent [sun kissed][cape flower][coconut sugar][dune][fog][saltaire][sea change][voyager]
+size [7.5 m us][22+ hour][25+ hour][40+ hour][60+ hour]
+Mer Sea Luxury Scented Candle in Tin - Voyager, 25 Hour Burn 
+Price: $12.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[voyager]
+Obvervation:  You have clicked voyager.
+
+Step 4
+Action:  click[25+ hour]
+Obvervation:  You have clicked 25+ hour.
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

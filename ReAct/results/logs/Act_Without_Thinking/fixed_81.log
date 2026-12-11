@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_81
+Observation:  WebShop 
+Instruction: 
+i need a french vanilla soy wax candle, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[french vanilla soy wax candle price < 40.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08SLJ2DJ1]
+Brighter Sky Bubble Candle, Natural Premium Soy Wax, Beige, French Vanilla, Aesthetic Candles, Gift Ideas, Candle Décor, Gift for Her, Candle Gift, Gift for Friend, Decorative Candles 
+$7.98 
+[B017I7RQPY]
+Natural Soy Wax Candle in Recycled bottle 
+$21.0 
+[B093D3GL6X]
+Zenrelax Candle French Vanilla Scented Candles Luxury Soy Wax Candles Odor Eliminating Highly Perfume Level Fragrance Home Scented Candles Long Lasting Burning Up to 30 Hours 7.5 OZ Premium Soy Blend 
+$16.99 
+
+Step 2
+Action:  click[B08SLJ2DJ1]
+Obvervation:  [Back to Search]
+[< Prev]
+scent [beige(vanilla)+pink(rose)][eucalyptus_beige][french vanilla_beige][french vanilla_blue][french vanilla_green][french vanilla_purple][french vanilla_yellow][lavender_beige][rose bouquet_pink]
+Brighter Sky Bubble Candle, Natural Premium Soy Wax, Beige, French Vanilla, Aesthetic Candles, Gift Ideas, Candle Décor, Gift for Her, Candle Gift, Gift for Friend, Decorative Candles 
+Price: $7.98 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[french vanilla_beige]
+Obvervation:  You have clicked french vanilla_beige.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_93
+Observation:  WebShop 
+Instruction: 
+i am looking for wireless bluetooth speakers in the color a, and price lower than 130.00 dollars 
+[Search]
+
+Step 1
+Action:  search[wireless bluetooth speakers color a price < 130.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B01MXSMZ3O]
+Gear4 Espresso Cup Portable Wireless Universal 3.0 Bluetooth Speaker (Cyan) 
+$19.99 
+[B01N59R01N]
+Gear4 Espresso Cup Portable Wireless Universal 3.0 Bluetooth Speaker (Blue) 
+$19.99 
+[B01LZS2A8M]
+HYTOBI Wireless Portable Bluetooth Speaker, 1200mAh with 6+ Hour Battery Life and Built in Micro SD Card Slot, White Trim 
+$100.0 
+
+Step 2
+Action:  click[B01MXSMZ3O]
+Obvervation:  [Back to Search]
+[< Prev]
+Gear4 Espresso Cup Portable Wireless Universal 3.0 Bluetooth Speaker (Cyan) 
+Price: $19.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

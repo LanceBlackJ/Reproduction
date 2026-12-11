@@ -1,0 +1,155 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_36
+Observation:  WebShop 
+Instruction: 
+i'm looking for a single pack of old style, brown hair dye, and price lower than 30.00 dollars 
+[Search]
+
+Step 1
+Action:  search[old style brown hair dye single pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000209JS2]
+Tints of Nature Natural Permanent Hair Dye, Nourishes hair & Covers Greys, 1 x 130ml - 8N Light Blonde 
+$21.58 
+[B08N4KLWLK]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+$12.99 
+[B08KHXSFRH]
+Speed Touch 10 Minute Hair Dye - Burgundy Wine - Natural Alternative to Henna Hair Color Grey Coverage For Women and Men - Ammonia Free With Botanical Extracts 
+$12.99 
+
+Step 2
+Action:  click[B08N4KLWLK]
+Obvervation:  [Back to Search]
+[< Prev]
+size [pack-of-3][single pack]
+color [copper brown][natural black][brown black][burgundy wine][caramel latte][hazelnut latte][l.m copper brown][natural brown]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+Price: $12.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[natural brown]
+Obvervation:  You have clicked natural brown.
+
+Step 4
+Action:  click[single pack]
+Obvervation:  You have clicked single pack.
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_36
+Observation:  WebShop 
+Instruction: 
+i'm looking for a single pack of old style, brown hair dye, and price lower than 30.00 dollars 
+[Search]
+
+Step 1
+Action:  search[old style brown hair dye single pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000209JS2]
+Tints of Nature Natural Permanent Hair Dye, Nourishes hair & Covers Greys, 1 x 130ml - 8N Light Blonde 
+$21.58 
+[B08N4KLWLK]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+$12.99 
+[B08KHXSFRH]
+Speed Touch 10 Minute Hair Dye - Burgundy Wine - Natural Alternative to Henna Hair Color Grey Coverage For Women and Men - Ammonia Free With Botanical Extracts 
+$12.99 
+
+Step 2
+Action:  click[B08N4KLWLK]
+Obvervation:  [Back to Search]
+[< Prev]
+size [pack-of-3][single pack]
+color [copper brown][natural black][brown black][burgundy wine][caramel latte][hazelnut latte][l.m copper brown][natural brown]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+Price: $12.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[natural brown]
+Obvervation:  You have clicked natural brown.
+
+Step 4
+Action:  click[single pack]
+Obvervation:  You have clicked single pack.
+
+Step 5
+Action:  click[Buy Now] To complete your purchase, here is a summary of the items you have selected:
+Obvervation:  Invalid action!
+
+Step 6
+Action:  click[Buy Now] (again, to ensure the purchase is completed)
+Obvervation:  Invalid action!
+
+Step 7
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+
+Step 8
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i'm looking for a single pack of old style, brown hair dye, and price lower than 30.00 dollars 
+[Search]
+
+Step 9
+Action:  search[old style brown hair dye single pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000209JS2]
+Tints of Nature Natural Permanent Hair Dye, Nourishes hair & Covers Greys, 1 x 130ml - 8N Light Blonde 
+$21.58 
+[B08N4KLWLK]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+$12.99 
+[B08KHXSFRH]
+Speed Touch 10 Minute Hair Dye - Burgundy Wine - Natural Alternative to Henna Hair Color Grey Coverage For Women and Men - Ammonia Free With Botanical Extracts 
+$12.99 
+
+Step 10
+Action:  click[B08N4KLWLK]
+Obvervation:  [Back to Search]
+[< Prev]
+size [pack-of-3][single pack]
+color [copper brown][natural black][brown black][burgundy wine][caramel latte][hazelnut latte][l.m copper brown][natural brown]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+Price: $12.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 11
+Action:  click[natural brown]
+Obvervation:  You have clicked natural brown.
+
+Step 12
+Action:  click[single pack]
+Obvervation:  You have clicked single pack.
+
+Step 13
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

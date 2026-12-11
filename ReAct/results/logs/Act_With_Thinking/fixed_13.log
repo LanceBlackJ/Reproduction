@@ -1,0 +1,194 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_13
+Observation:  WebShop 
+Instruction: 
+i need a long lasting 6.76 fl oz bottle of l'eau d'issey, and price lower than 100.00 dollars 
+[Search]
+
+Step 1
+Action:  search[6.76 fl oz l'eau d'issey long lasting]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000VOHH8I]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+$64.98 
+[B000MJZOPK]
+L'eau d'Issey by Issey Miyake for Women 3.3 oz Eau de Toilette Spray 
+$49.98 
+[B0012S249E]
+L'eau D'issey By Issey Miyake For Women. Shower Cream 6.7-Ounces 
+$31.36 
+
+Step 2
+Action:  click[B000VOHH8I]
+Obvervation:  [Back to Search]
+[< Prev]
+size [2.5 fl oz][6.76 fl oz (pack of 1)]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+Price: $64.98 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[6.76 fl oz (pack of 1)]
+Obvervation:  You have clicked 6.76 fl oz (pack of 1).
+
+Step 4
+Action:  click[Buy Now] To complete your purchase, you have selected the following item:
+Obvervation:  Invalid action!
+
+Step 5
+Action:  click[Buy Now] again
+Obvervation:  Invalid action!
+
+Step 6
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+L'eau De Issey Eau De Toilette Spray 6.8 Oz/ 200 Ml for Men by Issey Miyake 
+
+Step 7
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i need a long lasting 6.76 fl oz bottle of l'eau d'issey, and price lower than 100.00 dollars 
+[Search]
+
+Step 8
+Action:  search[6.76 fl oz l'eau d'issey long lasting]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000VOHH8I]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+$64.98 
+[B000MJZOPK]
+L'eau d'Issey by Issey Miyake for Women 3.3 oz Eau de Toilette Spray 
+$49.98 
+[B0012S249E]
+L'eau D'issey By Issey Miyake For Women. Shower Cream 6.7-Ounces 
+$31.36 
+
+Step 9
+Action:  click[B000VOHH8I]
+Obvervation:  [Back to Search]
+[< Prev]
+size [2.5 fl oz][6.76 fl oz (pack of 1)]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+Price: $64.98 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 10
+Action:  click[6.76 fl oz (pack of 1)]
+Obvervation:  You have clicked 6.76 fl oz (pack of 1).
+
+Step 11
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_13
+Observation:  WebShop 
+Instruction: 
+i need a long lasting 6.76 fl oz bottle of l'eau d'issey, and price lower than 100.00 dollars 
+[Search]
+
+Step 1
+Action:  search[6.76 fl oz l'eau d'issey long lasting]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000VOHH8I]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+$64.98 
+[B000MJZOPK]
+L'eau d'Issey by Issey Miyake for Women 3.3 oz Eau de Toilette Spray 
+$49.98 
+[B0012S249E]
+L'eau D'issey By Issey Miyake For Women. Shower Cream 6.7-Ounces 
+$31.36 
+
+Step 2
+Action:  click[B000VOHH8I]
+Obvervation:  [Back to Search]
+[< Prev]
+size [2.5 fl oz][6.76 fl oz (pack of 1)]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+Price: $64.98 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[6.76 fl oz (pack of 1)]
+Obvervation:  You have clicked 6.76 fl oz (pack of 1).
+
+Step 4
+Action:  click[Buy Now] To complete your purchase, you have selected the following item:
+Obvervation:  Invalid action!
+
+Step 5
+Action:  click[Buy Now] again
+Obvervation:  Invalid action!
+
+Step 6
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+L'eau De Issey Eau De Toilette Spray 6.8 Oz/ 200 Ml for Men by Issey Miyake 
+
+Step 7
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i need a long lasting 6.76 fl oz bottle of l'eau d'issey, and price lower than 100.00 dollars 
+[Search]
+
+Step 8
+Action:  search[6.76 fl oz l'eau d'issey long lasting]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000VOHH8I]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+$64.98 
+[B000MJZOPK]
+L'eau d'Issey by Issey Miyake for Women 3.3 oz Eau de Toilette Spray 
+$49.98 
+[B0012S249E]
+L'eau D'issey By Issey Miyake For Women. Shower Cream 6.7-Ounces 
+$31.36 
+
+Step 9
+Action:  click[B000VOHH8I]
+Obvervation:  [Back to Search]
+[< Prev]
+size [2.5 fl oz][6.76 fl oz (pack of 1)]
+L'eau D'issey By Issey Miyake for MenEau De Toilette Spray, 6.7 Fl Oz Bottle 
+Price: $64.98 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 10
+Action:  click[6.76 fl oz (pack of 1)]
+Obvervation:  You have clicked 6.76 fl oz (pack of 1).
+
+Step 11
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

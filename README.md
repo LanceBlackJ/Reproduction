@@ -17,3 +17,13 @@
 本论文主要提出了一种结合蒙特卡洛树搜索增强LM的性能的办法。复现后，成功实现了相应的提升效果。
 
 同时还在本实验上做了特定的结合记忆化搜索的改进。经过在Game of 24上增加相关记忆功能后，其结果加快了搜索效率，同时解决了token。
+
+**ReAct: Synergizing Reasoning and Acting in Language Models**
+
+12月11日
+
+本论文主要通过让模型在生成的过程中增加环境的反馈信息，提高模型的决策准确度。
+
+本论文的复现结果与原论文并不一致，ReAct的结果低于Act的结果，这可能与**Exploring the Necessity of Reasoning in LLM-based Agent Scenarios**文章中说的原因有关。
+
+同时本实验的基础上我还增加了开启思考模式的实验，其结果在ReAct上有所提升，但在Act上有所下降。

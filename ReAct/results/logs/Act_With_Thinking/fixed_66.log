@@ -1,0 +1,78 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_66
+Observation:  WebShop 
+Instruction: 
+i am looking for some alcohol free skin care, and price lower than 70.00 dollars 
+[Search]
+
+Step 1
+Action:  search[alcohol free skin care]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08H1X53JR]
+Rose Water Spray for Face Care - Pure Rosewater Facial Mist for Aging Skin and Alcohol Free Toner for Face - Nourishing and Hydrating Face Mist for Oily Sensitive Dry Skin and Oily Scalp Care Cleanser 
+$9.95 
+[B006NTA9T4]
+Aniise Face Cleanser Cleansing Milk For Face And Eyes Facial Cleanser Skin Care Product - For All Skin Types Alcohol And Soap Free Natural Face Lotion Make Up Remover 
+$46.0 
+[B000U5O650]
+Neutrogena Oil- and Alcohol-Free Facial Toner, Hypoallergenic Skin-Purifying Face Toner to Cleanse, Recondition and Purify Skin, Non-Comedogenic, Quick-Absorbing, 8.5 fl. oz 
+$5.84 
+
+Step 2
+Action:  click[B08H1X53JR]
+Obvervation:  [Back to Search]
+[< Prev]
+Rose Water Spray for Face Care - Pure Rosewater Facial Mist for Aging Skin and Alcohol Free Toner for Face - Nourishing and Hydrating Face Mist for Oily Sensitive Dry Skin and Oily Scalp Care Cleanser 
+Price: $9.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.1
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_66
+Observation:  WebShop 
+Instruction: 
+i am looking for some alcohol free skin care, and price lower than 70.00 dollars 
+[Search]
+
+Step 1
+Action:  search[alcohol free skin care]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08H1X53JR]
+Rose Water Spray for Face Care - Pure Rosewater Facial Mist for Aging Skin and Alcohol Free Toner for Face - Nourishing and Hydrating Face Mist for Oily Sensitive Dry Skin and Oily Scalp Care Cleanser 
+$9.95 
+[B006NTA9T4]
+Aniise Face Cleanser Cleansing Milk For Face And Eyes Facial Cleanser Skin Care Product - For All Skin Types Alcohol And Soap Free Natural Face Lotion Make Up Remover 
+$46.0 
+[B000U5O650]
+Neutrogena Oil- and Alcohol-Free Facial Toner, Hypoallergenic Skin-Purifying Face Toner to Cleanse, Recondition and Purify Skin, Non-Comedogenic, Quick-Absorbing, 8.5 fl. oz 
+$5.84 
+
+Step 2
+Action:  click[B08H1X53JR]
+Obvervation:  [Back to Search]
+[< Prev]
+Rose Water Spray for Face Care - Pure Rosewater Facial Mist for Aging Skin and Alcohol Free Toner for Face - Nourishing and Hydrating Face Mist for Oily Sensitive Dry Skin and Oily Scalp Care Cleanser 
+Price: $9.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.1

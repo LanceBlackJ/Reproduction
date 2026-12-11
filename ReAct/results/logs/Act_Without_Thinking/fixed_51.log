@@ -1,0 +1,49 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_51
+Observation:  WebShop 
+Instruction: 
+locate the ambesonne harbour stripe throw pillow cover, 18 x 18 inch, double sided.  i want the salmon brown color, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[ambesonne harbour stripe throw pillow cover 18 x 18 inch double sided salmon brown]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B071ZZB5QC]
+Ambesonne Graffiti Throw Pillow Cushion Cover, Modern and Grunge Wall with a Girl and Words Casual Youth Urban Fashion Print, Decorative Square Accent Pillow Case, 24" X 24", Yellow Grey 
+$26.99 
+[B082DHFTXH]
+Ambesonne Irish Decorative Throw Pillow Case Pack of 4, National Foliage Pattern Intricate Twigs and Dots Trefoil Botanical Abstraction, Cushion Cover for Couch Living Room Car, 18", Lime Green 
+$19.95 
+[B075FZMXGS]
+Ambesonne Harbour Stripe Throw Pillow Cushion Cover, Abstract Brushstroke Nautical Ocean Horizontal Lines Soft Picture, Decorative Square Accent Pillow Case, 16" X 16", Dark Blue 
+$19.99 
+
+Step 2
+Action:  click[B075FZMXGS]
+Obvervation:  [Back to Search]
+[< Prev]
+size [16" x 16"][18 x 18-inch][20" x 20"][24" x 24"][26" x 16"][26" x 26"][28" x 28"][36" x 16"][36" x 36"][40" x 40"]
+color [avocado green][azure blue][black peach][black white][blue][blue redwood][blue umber][blue white][blue and white][brown green][brown navy][brown pink][brown white][burgundy grey][caramel green][charcoal grey][coral peach][dark blue][dimgrey][fern green][fern green white][forest green sky blue][fuchsia peach][green brown][green coral][green navy][green orange][green white][marigold pink][navy white][night blue][olive green][orange yellow][pink white][rainbow colors][salmon brown][scarlet black][tan blue][white beige][white black][white blue][white brown][white umber][white and blue][yellow black]
+Ambesonne Harbour Stripe Throw Pillow Cushion Cover, Abstract Brushstroke Nautical Ocean Horizontal Lines Soft Picture, Decorative Square Accent Pillow Case, 16" X 16", Dark Blue 
+Price: $19.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[salmon brown]
+Obvervation:  You have clicked salmon brown.
+
+Step 4
+Action:  click[18 x 18-inch]
+Obvervation:  You have clicked 18 x 18-inch.
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

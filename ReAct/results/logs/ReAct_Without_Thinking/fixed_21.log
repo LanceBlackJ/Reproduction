@@ -1,0 +1,75 @@
+
+========== New Attempt ==========
+Method: ReAct_Without_Thinking
+Task: fixed_21
+Observation:  WebShop 
+Instruction: 
+can you find me a shelf stable potato side dish?  i want something that i can cook in the microwave, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B004PEET4K]
+HORMEL COMPLEATS Chicken Breast & Mashed Potatoes With Gravy Microwave Tray, 10 oz. (6 Pack) 
+$12.72 
+[B001EQ5AVI]
+HORMEL COMPLEATS Roast Beef & Mashed Potatoes With Gravy Microwave Tray, 9 oz. (6 Pack) 
+$12.36 
+[B000V1JVAI]
+HORMEL COMPLEATS Meatloaf & Gravy With Mashed Potatoes Microwave Tray, 9 oz. (6 Pack) 
+$11.88 
+
+Step 2
+Action:  think[None of the options are just a potato side dish. I should try a different search.]
+Obvervation:  OK.
+
+Step 3
+Action:  search[shelf stable mashed potatoes microwave]
+Obvervation:  Invalid action!
+
+Step 4
+Action:  search[shelf stable potato side dish microwave only potatoes]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  search[shelf stable potato side dish microwave no meat]
+Obvervation:  Invalid action!
+
+Step 6
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 7
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 8
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 9
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 10
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 12
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 13
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!
+
+Step 14
+Action:  search[shelf stable potato side dish microwave]
+Obvervation:  Invalid action!

@@ -1,0 +1,282 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_38
+Observation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 1
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 2
+Action:  click[B08JVG9WTS]
+Obvervation:  [Back to Search]
+[< Prev]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+Price: $136.29 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Features]
+Obvervation:  [Back to Search]
+[< Prev]
+【LED TV Stand】: High Gloss TV cabinet measures 47.2 x 14.7 x 13.6 inch; Designed with LED light at the bottom, easily change 16 colors with the included remote control, fantastic design will provide an attractive visual experience especially at night 
+【Spacious Storage】: The TV stand features 4 open shelf for easy storage, creates additional space to store books, CDs, remote control, DVDs, game consoles, media players, etc., keep them well-organized and save clutter from living room 
+【Sturdy and Durable】: Modern white television stand is constructed of premium MDF, durable and stable, high gloss process makes this entertainment center media stand has good breathability and glossy; Rubber foot pad to protect your floor from scratching 
+【Elegant and Stylish Design】: This elegant glossy tv console table adds dynamic vibrancy to a contemporary living, perfectly use at living room for its spacious tabletop area, simple structure and exquisite look will highlight your office or home decor 
+【Easy to Assemble】: Television console with fittings provided for quick and easy installation. Easy to wipe clean with damp cloth. For any problem about the high gloss TV stand with LED lights, please feel free to contact us 
+
+Step 4
+Action:  click[Description]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 6
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 7
+Action:  click[B099X61TH9]
+Obvervation:  [Back to Search]
+[< Prev]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+Price: $129.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 8
+Action:  click[Features]
+Obvervation:  [Back to Search]
+[< Prev]
+★〖US Fast Shipping〗 This item will shipped from CA or PA. So it need 7-15 days to deliver. Our product is good with reasonable price and we believe you will worth it. So please wait for it patiently! Thanks. ^_^ 
+★〖Black LED TV Stand〗Central entertainment features LED lights system with remote ON/OFF and color control,for up to 63-inch TV Screens 
+★〖Modern TV Stand〗Generous,white gloss finish design take extra energy and time in manufacturing process, ensure the accent table superior and graceful 
+★〖Dimension〗Width: 63 inches / Height: 17.7 inches / Depth: 13.8 inches. Large storage -TV Stand with 2 center drawers and open shelves for your gaming consoles 
+★〖High Gloss TV Stand〗MFC board +High Gloss acrylic +LED Lighting, all sides in the same color and fininshed in white,easy to clean 
+
+Step 9
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 10
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 11
+Action:  click[B099X61TH9]
+Obvervation:  [Back to Search]
+[< Prev]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+Price: $129.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 12
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_38
+Observation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 1
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 2
+Action:  click[B08JVG9WTS]
+Obvervation:  [Back to Search]
+[< Prev]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+Price: $136.29 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+About Ejoyous White High Gloss TV Stand with LED Lights and 4 Open Storage Shelf   High gloss Entertainment Center Media Stand is made from premium MDF, durable and can last for long time using.  With LED light design, you can easily light up the TV stand and change color with remote control, brings a fantastic visual experience.  4 open storage shelf offer plenty of storage space to store books, magazines, CD, DVD, video games and other stuffs, making your living room tidy and well organized.  Covered with high gloss finish, this glossy TV media console table will bring a modern and stylish flair for your living room, fits for most home decor.  Due to its LED design and meticulous treatment, this TV cabinet has exquisite look and smooth surface.  Our television stand is suitable for your lounge room, living room, bedroom and more places.  Easy to assemble the modern TV cabinet based on instruction. Finished with high gloss surface, easily wipe clean with damp cloth.   Specification:  Condition:100% Brand New  Material: MDF  Color: White  Finish: High Gloss  Size: 134 x 39 x 29cm /47.2 x 14.7 x 13.6 inch   Package Included:  1 x High Gloss TV Stand with LED Light  1 x Remote Control 
+
+Step 4
+Action:  click[Features]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 6
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 7
+Action:  click[B099X61TH9]
+Obvervation:  [Back to Search]
+[< Prev]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+Price: $129.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 8
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+Material:Wood 
+
+Step 9
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 10
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 
+
+Step 11
+Action:  click[B099X61TH9]
+Obvervation:  [Back to Search]
+[< Prev]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+Price: $129.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 12
+Action:  click[Features]
+Obvervation:  [Back to Search]
+[< Prev]
+★〖US Fast Shipping〗 This item will shipped from CA or PA. So it need 7-15 days to deliver. Our product is good with reasonable price and we believe you will worth it. So please wait for it patiently! Thanks. ^_^ 
+★〖Black LED TV Stand〗Central entertainment features LED lights system with remote ON/OFF and color control,for up to 63-inch TV Screens 
+★〖Modern TV Stand〗Generous,white gloss finish design take extra energy and time in manufacturing process, ensure the accent table superior and graceful 
+★〖Dimension〗Width: 63 inches / Height: 17.7 inches / Depth: 13.8 inches. Large storage -TV Stand with 2 center drawers and open shelves for your gaming consoles 
+★〖High Gloss TV Stand〗MFC board +High Gloss acrylic +LED Lighting, all sides in the same color and fininshed in white,easy to clean 
+
+Step 13
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i am searching for a high gloss tv stand with additional storage space. also, choose an ob color, and price lower than 190.00 dollars 
+[Search]
+
+Step 14
+Action:  search[high gloss tv stand with storage price < 190.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09NQZZHD9]
+AISHEE Modern Minimalist TV Cabinet Living Room with 20 Colors LED Lights,TV Stand Entertainment Center (White) Modern High-Gloss LED TV Cabinet, Entertainment Storage Shelf for Living Room 
+$883.29 
+[B08JVG9WTS]
+Modern TV Stand with LED Light, High Gloss TV Cabinet Wooden Entertainment Center Media Console Table Glossy Television Stand with 4 Open Storage Shelf for Home Living Room Furniture, White 
+$136.29 
+[B099X61TH9]
+TV Stand with High Gloss LED Lights | Media TV Console Table Storage Cabinet Drawers | Large TV Stand Shelves, Black 
+$129.99 

@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_7
+Observation:  WebShop 
+Instruction: 
+i'm looking for a styling cream that is cruelty free and for short hair, and price lower than 30.00 dollars 
+[Search]
+
+Step 1
+Action:  search[styling cream cruelty free short hair]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B008HRRWHM]
+Argan Magic Nourishing Hair Cream - Hydrates, Conditions, and Eliminates Frizz for All Hair Types | Seals in Shine | Made in USA, Paraben Free, Cruelty Free (8.5 oz) 
+$12.95 
+[B08PQ33DJW]
+DIRT Silky Cream - Vegan Hair Styling Cream - Multi-Use Treatment - 4 oz - Thermal Protection, Conditioning, Volume, Anti-Frizz, Safe for Color Treated Hair- Unisex Product for Men and Women 
+$16.0 
+[B01ERIIWWS]
+Maria Nila Styling Cream 100 ml - Leaves Hair With A Salt Water Feeling. 100% Vegan. Sulfate-free and Paraben-free. 
+$30.95 
+
+Step 2
+Action:  click[B008HRRWHM]
+Obvervation:  [Back to Search]
+[< Prev]
+size [2 pack][8.5 ounce (pack of 1)]
+Argan Magic Nourishing Hair Cream - Hydrates, Conditions, and Eliminates Frizz for All Hair Types | Seals in Shine | Made in USA, Paraben Free, Cruelty Free (8.5 oz) 
+Price: $12.95 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[8.5 ounce (pack of 1)]
+Obvervation:  You have clicked 8.5 ounce (pack of 1).
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

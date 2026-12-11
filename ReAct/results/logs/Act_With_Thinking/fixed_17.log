@@ -1,0 +1,98 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_17
+Observation:  WebShop 
+Instruction: 
+i am looking for mn4 color foundation for my sensitive skin, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[MN4 color foundation sensitive skin price < 40.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B077PR9TL4]
+Physicians Formula The Healthy Foundation with SPF 20, LW2, 1 Fl Oz 
+$7.59 
+[B07VLKYJNH]
+PÜR 4-in-1 Love Your Selfie Longwear Foundation & Concealer - Full Coverage Foundation & Concealer Makeup For Dark Spots, Blemishes and Imperfections - Long-Lasting Liquid Makeup & Skincare 
+$36.0 
+[B09KHBZ8FJ]
+Retractable Makeup Brushes Powder Foundation Blending Brush Make Up Cosmetics Tools 1 Pcs Makeup Brushes & Tools Travel 
+$9.02 
+
+Step 2
+Action:  click[B077PR9TL4]
+Obvervation:  [Back to Search]
+[< Prev]
+color [1][dc1][dn3][dn4][lc1][ln3][ln4][lw2][mc1][mn3][mn4][mw2]
+size [1 fl oz (pack of 1)][1 ounce (pack of 1)][1 fluid ounce]
+Physicians Formula The Healthy Foundation with SPF 20, LW2, 1 Fl Oz 
+Price: $7.59 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[mn4]
+Obvervation:  You have clicked mn4.
+
+Step 4
+Action:  click[1 fl oz (pack of 1)]
+Obvervation:  You have clicked 1 fl oz (pack of 1).
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_17
+Observation:  WebShop 
+Instruction: 
+i am looking for mn4 color foundation for my sensitive skin, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[MN4 color foundation sensitive skin price < 40.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B077PR9TL4]
+Physicians Formula The Healthy Foundation with SPF 20, LW2, 1 Fl Oz 
+$7.59 
+[B07VLKYJNH]
+PÜR 4-in-1 Love Your Selfie Longwear Foundation & Concealer - Full Coverage Foundation & Concealer Makeup For Dark Spots, Blemishes and Imperfections - Long-Lasting Liquid Makeup & Skincare 
+$36.0 
+[B09KHBZ8FJ]
+Retractable Makeup Brushes Powder Foundation Blending Brush Make Up Cosmetics Tools 1 Pcs Makeup Brushes & Tools Travel 
+$9.02 
+
+Step 2
+Action:  click[B077PR9TL4]
+Obvervation:  [Back to Search]
+[< Prev]
+color [1][dc1][dn3][dn4][lc1][ln3][ln4][lw2][mc1][mn3][mn4][mw2]
+size [1 fl oz (pack of 1)][1 ounce (pack of 1)][1 fluid ounce]
+Physicians Formula The Healthy Foundation with SPF 20, LW2, 1 Fl Oz 
+Price: $7.59 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[mn4]
+Obvervation:  You have clicked mn4.
+
+Step 4
+Action:  click[1 fl oz (pack of 1)]
+Obvervation:  You have clicked 1 fl oz (pack of 1).
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

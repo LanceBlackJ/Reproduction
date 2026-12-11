@@ -1,0 +1,80 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_52
+Observation:  WebShop 
+Instruction: 
+i want a body wash that is dermatologist tested. it should have a cucumber and aloe scent, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[dermatologist tested cucumber aloe body wash price < 40.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07QMVKPQP]
+Hello Bello Baby Shampoo + Body Wash - Tear-Free, Hypoallergenic, Dermatologist & Pediatrician Tested - Thoughful Ingredients - Lavender 10 Fl Oz (Pack of 1) 
+$14.44 
+[B093ZNDMMS]
+HASK LAVENDER + VANILLA Body Wash- Refreshing, vegan formula, hypoallergenic, dermatologist tested, pH balanced- 24.5 oz Bottle 
+$9.95 
+[B0049TUQ48]
+Babo Botanicals Swim & Sport 3-in-1 Face, Hand & Body Cleansing Wipes - with Natural Cucumber & Aloe Vera, Cucumber Aloe - For Babies, Kids or Extra Sensitive Skin - 30 ct 
+$8.49 
+
+Step 2
+Action:  click[B0049TUQ48]
+Obvervation:  [Back to Search]
+[< Prev]
+unit count [30][120]
+Babo Botanicals Swim & Sport 3-in-1 Face, Hand & Body Cleansing Wipes - with Natural Cucumber & Aloe Vera, Cucumber Aloe - For Babies, Kids or Extra Sensitive Skin - 30 ct 
+Price: $8.49 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.06666666666666667
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_52
+Observation:  WebShop 
+Instruction: 
+i want a body wash that is dermatologist tested. it should have a cucumber and aloe scent, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[dermatologist tested cucumber aloe body wash]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07QMVKPQP]
+Hello Bello Baby Shampoo + Body Wash - Tear-Free, Hypoallergenic, Dermatologist & Pediatrician Tested - Thoughful Ingredients - Lavender 10 Fl Oz (Pack of 1) 
+$14.44 
+[B093ZNDMMS]
+HASK LAVENDER + VANILLA Body Wash- Refreshing, vegan formula, hypoallergenic, dermatologist tested, pH balanced- 24.5 oz Bottle 
+$9.95 
+[B0049TUQ48]
+Babo Botanicals Swim & Sport 3-in-1 Face, Hand & Body Cleansing Wipes - with Natural Cucumber & Aloe Vera, Cucumber Aloe - For Babies, Kids or Extra Sensitive Skin - 30 ct 
+$8.49 
+
+Step 2
+Action:  click[B0049TUQ48]
+Obvervation:  [Back to Search]
+[< Prev]
+unit count [30][120]
+Babo Botanicals Swim & Sport 3-in-1 Face, Hand & Body Cleansing Wipes - with Natural Cucumber & Aloe Vera, Cucumber Aloe - For Babies, Kids or Extra Sensitive Skin - 30 ct 
+Price: $8.49 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.06666666666666667

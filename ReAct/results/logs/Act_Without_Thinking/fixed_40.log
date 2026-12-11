@@ -1,0 +1,45 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_40
+Observation:  WebShop 
+Instruction: 
+i need a futon and chaise set that is made with faux leather. and i would prefer the navy linen color, and price lower than 120.00 dollars 
+[Search]
+
+Step 1
+Action:  search[futon and chaise set faux leather navy linen]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B005FKMUHQ]
+DHP Emily Futon With Chrome Legs, Black Faux Leather 
+$100.0 
+[B07G5ZK2GG]
+DHP Emily Futon With Chrome Legs, Green Velvet 
+$380.0 
+[B06W54LLXW]
+DHP Emily Rectangular Storage Ottoman, Grey Linen 
+$124.99 
+
+Step 2
+Action:  click[B005FKMUHQ]
+Obvervation:  [Back to Search]
+[< Prev]
+color [black feax leather][burgundy velvet][green velvet][grey linen][grey velvet][navy linen][pink velvet][vanilla faux leather]
+style [chaise lounger][futon][futon and chaise set][convertible futon][rectangular ottoman]
+DHP Emily Futon With Chrome Legs, Black Faux Leather 
+Price: $100.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[navy linen]
+Obvervation:  You have clicked navy linen.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.75

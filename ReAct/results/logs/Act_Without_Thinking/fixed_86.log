@@ -1,0 +1,54 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_86
+Observation:  WebShop 
+Instruction: 
+i need high speed hdmi cables that are 10 feet long and in a 5 pack, and price lower than 60.00 dollars 
+[Search]
+
+Step 1
+Action:  search[10 feet 5 pack high speed hdmi cable]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07D6JNW7D]
+Amazon Basics High-Speed Mini-HDMI to HDMI TV Adapter Cable Adapter - 6 Feet (10-Pack) 
+$62.93 
+[B07D6M7LMP]
+Amazon Basics High-Speed Mini-HDMI to HDMI TV Adapter Cable Adapter - 3 Feet (10-Pack) 
+$45.8 
+[B014I8UHXE]
+Amazon Basics High-Speed Mini-HDMI to HDMI TV Adapter Cable (Supports Ethernet, 3D, and Audio Return) - 10 Feet 
+$8.56 
+
+Step 2
+Action:  click[B014I8UHXE]
+Obvervation:  [Back to Search]
+[< Prev]
+size [3 feet][6 feet][10 feet]
+style [1-pack][10-pack]
+pattern name [cable][cable + cable - 6 feet][cable + cable, (5-pack)]
+Amazon Basics High-Speed Mini-HDMI to HDMI TV Adapter Cable (Supports Ethernet, 3D, and Audio Return) - 10 Feet 
+Price: $8.56 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[pattern name]
+Obvervation:  Invalid action!
+
+Step 4
+Action:  click[cable, (5-pack)]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  click[cable + cable, (5-pack)]
+Obvervation:  You have clicked cable + cable, (5-pack).
+
+Step 6
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

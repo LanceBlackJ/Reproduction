@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_56
+Observation:  WebShop 
+Instruction: 
+i'm looking for a high performance paint contrast projector, and price lower than 250.00 dollars 
+[Search]
+
+Step 1
+Action:  search[high performance paint contrast projector]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07JX7QM8G]
+Smarter Surfaces Projector Paint Pro 65ft²/25.40floz + Smart White Primer 65ft² - Projectable Wall - Projector Screen White - High-Definition Projection - Gain V.alue 1.1 Viewing Angle 140° 
+$211.0 
+[B08X6MNWBN]
+Smart Projector Paint 65ft²/25floz - 4K Projectable Wall Paint - Projector Screen Paint White - Make a Projection Screen On A Wall - Gain Value 1.0 Viewing Angle 140° - Free Express Shipment 
+$149.0 
+[B0922YTVF2]
+HD Mini Projector, Professional 1080P LCD Portable Household Projector Smart Multimedia Home Theater Movie Projector for Outdoor/Indoor Supported 1000:1/16:9/AV/HDMI/VGA/Memory Card/USB/TV/DC 
+$72.49 
+
+Step 2
+Action:  click[B08X6MNWBN]
+Obvervation:  [Back to Search]
+[< Prev]
+model [projection paint][projection paint contrast][projection paint pro]
+Smart Projector Paint 65ft²/25floz - 4K Projectable Wall Paint - Projector Screen Paint White - Make a Projection Screen On A Wall - Gain Value 1.0 Viewing Angle 140° - Free Express Shipment 
+Price: $149.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[projection paint contrast]
+Obvervation:  You have clicked projection paint contrast.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

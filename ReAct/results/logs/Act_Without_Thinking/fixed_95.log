@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_95
+Observation:  WebShop 
+Instruction: 
+i would like to have a kosher gelato, and price lower than 130.00 dollars 
+[Search]
+
+Step 1
+Action:  search[kosher gelato price < 130.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B084L27RJK]
+Perfect Gelato [Gelato Stabilizer] ☮ Vegan ✡ OU Kosher Certified - 400g/14oz (stabilizes and prevents crystal formation in gelato recipes) 
+$29.99 
+[B07NQN55RB]
+Talenti Layers Cherry Cheesecake Non-GMO Sourced Ingredients and OUD Kosher 306.1g 
+$100.0 
+[B07NQN58ZC]
+Talenti Layers Salted Caramel Truffle Non-GMO Sourced Ingredients and OUD Kosher 323.1g 
+$100.0 
+
+Step 2
+Action:  click[B084L27RJK]
+Obvervation:  [Back to Search]
+[< Prev]
+Perfect Gelato [Gelato Stabilizer] ☮ Vegan ✡ OU Kosher Certified - 400g/14oz (stabilizes and prevents crystal formation in gelato recipes) 
+Price: $29.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.1

@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_34
+Observation:  WebShop 
+Instruction: 
+i'm looking for  made a cookies for birthday parties, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[made a cookies for birthday parties]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000H7EXTA]
+Happy Birthday Fortune Cookies – Unique Gourmet Gift - Kosher Certified 
+$12.99 
+[B09JNSHVXC]
+Christmas Cupcake Toppers Christmas Toothpick: 30pcs Xmas Cake Picks Cake Decor for Party Holiday Supplies 
+$11.49 
+[B085ZJLM2W]
+OREO Birthday Cake Chocolate Sandwich Cookies, 12 - 17 oz Family Size packages 
+$100.0 
+
+Step 2
+Action:  click[B000H7EXTA]
+Obvervation:  [Back to Search]
+[< Prev]
+Happy Birthday Fortune Cookies – Unique Gourmet Gift - Kosher Certified 
+Price: $12.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.1

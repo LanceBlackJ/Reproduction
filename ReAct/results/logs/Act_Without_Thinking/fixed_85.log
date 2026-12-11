@@ -1,0 +1,49 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_85
+Observation:  WebShop 
+Instruction: 
+i need a chocolate coated wafers with a 4.41 ounce size. and i choose the caramel flavor, and price lower than 80.00 dollars 
+[Search]
+
+Step 1
+Action:  search[4.41 ounce chocolate coated wafers caramel flavor]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B085QMTTSC]
+Loacker Tortina Premium Chocolate Coated Wafer, Triple Dark, 125g/4.41 oz., pack of 12 
+$41.99 
+[B06XFLJP9W]
+Loacker Quadratini Premium Tiramisu Wafer Cookies, 220g/7.76oz 
+$5.35 
+[B071GWPXZY]
+Loacker Quadratini Premium Cocoa & Milk Wafer Cookies, 250g/8.82oz 
+$100.0 
+
+Step 2
+Action:  click[B085QMTTSC]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [dark noir][original][triple dark][white][caramel]
+size [4.41 ounce][4.41 ounce (pack of 1)][4.41 ounce (pack of 12)]
+Loacker Tortina Premium Chocolate Coated Wafer, Triple Dark, 125g/4.41 oz., pack of 12 
+Price: $41.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[caramel]
+Obvervation:  You have clicked caramel.
+
+Step 4
+Action:  click[4.41 ounce (pack of 1)]
+Obvervation:  You have clicked 4.41 ounce (pack of 1).
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

@@ -1,0 +1,137 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_90
+Observation:  WebShop 
+Instruction: 
+i would like a 7 piece king comforter set decorated with flowers and is machine washable, and price lower than 70.00 dollars 
+[Search]
+
+Step 1
+Action:  search[7 piece king comforter set flowers machine washable]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07ZD3RC13]
+Riverbrook Home Turin Comforter Set, King, Silver, 7 Piece Set 
+$167.99 
+[B005Y8GE6C]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+$146.34 to $79.79 
+[B07N8WKPP7]
+Madison Park Palisades 7 Piece Faux Suede Comforter Set, California King, Purple 
+$136.99 
+
+Step 2
+Action:  click[B005Y8GE6C]
+Obvervation:  [Back to Search]
+[< Prev]
+size [queen (90 in x 90 in)][king (104 in x 92 in)][california king (104 in x 92 in)]
+color [black][blue][brown][coral][purple]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+Price: $146.34 to $79.79 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[king (104 in x 92 in)]
+Obvervation:  You have clicked king (104 in x 92 in).
+
+Step 4
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+The Madison Park 7 Piece Palisades Comforter Set offers you a casual alternative in fashion bedding. The reverse of the comforter is solid coral. The soft microsuede in ivory, coral and brown is pieced together to create this beautiful bed. The decorative pillows are embroidered and pieced to add a decorative element to this simple, yet beautiful bedding collection. With hypoallergenic filling in the comforter and pillows, this stylish comforter set easily refreshes your bedroom decor and is machine washable for easy care. 
+
+Step 5
+Action:  click[Features]
+Obvervation:  Invalid action!
+
+Step 6
+Action:  click[Buy Now]
+Obvervation:  Invalid action!
+
+Step 7
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i would like a 7 piece king comforter set decorated with flowers and is machine washable, and price lower than 70.00 dollars 
+[Search]
+
+Step 8
+Action:  search[7 piece king comforter set flowers machine washable price < 70.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07ZD3RC13]
+Riverbrook Home Turin Comforter Set, King, Silver, 7 Piece Set 
+$167.99 
+[B005Y8GE6C]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+$146.34 to $79.79 
+[B07N8WKPP7]
+Madison Park Palisades 7 Piece Faux Suede Comforter Set, California King, Purple 
+$136.99 
+
+Step 9
+Action:  click[B005Y8GE6C]
+Obvervation:  [Back to Search]
+[< Prev]
+size [queen (90 in x 90 in)][king (104 in x 92 in)][california king (104 in x 92 in)]
+color [black][blue][brown][coral][purple]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+Price: $146.34 to $79.79 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 10
+Action:  click[Description]
+Obvervation:  [Back to Search]
+[< Prev]
+The Madison Park 7 Piece Palisades Comforter Set offers you a casual alternative in fashion bedding. The reverse of the comforter is solid coral. The soft microsuede in ivory, coral and brown is pieced together to create this beautiful bed. The decorative pillows are embroidered and pieced to add a decorative element to this simple, yet beautiful bedding collection. With hypoallergenic filling in the comforter and pillows, this stylish comforter set easily refreshes your bedroom decor and is machine washable for easy care. 
+
+Step 11
+Action:  click[Back to Search]
+Obvervation:  WebShop 
+Instruction: 
+i would like a 7 piece king comforter set decorated with flowers and is machine washable, and price lower than 70.00 dollars 
+[Search]
+
+Step 12
+Action:  search[7 piece king comforter set flowers machine washable price < 70.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07ZD3RC13]
+Riverbrook Home Turin Comforter Set, King, Silver, 7 Piece Set 
+$167.99 
+[B005Y8GE6C]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+$146.34 to $79.79 
+[B07N8WKPP7]
+Madison Park Palisades 7 Piece Faux Suede Comforter Set, California King, Purple 
+$136.99 
+
+Step 13
+Action:  click[Next >]
+Obvervation:  Invalid action!
+
+Step 14
+Action:  click[B005Y8GE6C]
+Obvervation:  [Back to Search]
+[< Prev]
+size [queen (90 in x 90 in)][king (104 in x 92 in)][california king (104 in x 92 in)]
+color [black][blue][brown][coral][purple]
+Madison Park Palisades 7 Piece Comforter Set Size: King 
+Price: $146.34 to $79.79 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]

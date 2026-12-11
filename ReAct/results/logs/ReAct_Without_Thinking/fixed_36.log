@@ -1,0 +1,75 @@
+
+========== New Attempt ==========
+Method: ReAct_Without_Thinking
+Task: fixed_36
+Observation:  WebShop 
+Instruction: 
+i'm looking for a single pack of old style, brown hair dye, and price lower than 30.00 dollars 
+[Search]
+
+Step 1
+Action:  search[old style brown hair dye single pack]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000209JS2]
+Tints of Nature Natural Permanent Hair Dye, Nourishes hair & Covers Greys, 1 x 130ml - 8N Light Blonde 
+$21.58 
+[B08N4KLWLK]
+Hair Dye Natural Extract Ammonia Free,Natural Black, Instant Hair Color, 1 Minute Hair Dye, Gray Coverage, Henna Alternative, Olive Oil, Protects Scalp, Long Lasting 
+$12.99 
+[B08KHXSFRH]
+Speed Touch 10 Minute Hair Dye - Burgundy Wine - Natural Alternative to Henna Hair Color Grey Coverage For Women and Men - Ammonia Free With Botanical Extracts 
+$12.99 
+
+Step 2
+Action:  think[None of the options are old style brown. I should try a different search.]
+Obvervation:  OK.
+
+Step 3
+Action:  search[old style brown hair dye single pack]
+Obvervation:  Invalid action!
+
+Step 4
+Action:  search[old style brown hair dye]
+Obvervation:  Invalid action!
+
+Step 5
+Action:  search[brown hair dye single pack]
+Obvervation:  Invalid action!
+
+Step 6
+Action:  search[brown hair dye]
+Obvervation:  Invalid action!
+
+Step 7
+Action:  search[old style hair dye]
+Obvervation:  Invalid action!
+
+Step 8
+Action:  search[old style hair dye brown]
+Obvervation:  Invalid action!
+
+Step 9
+Action:  search[old style hair color brown]
+Obvervation:  Invalid action!
+
+Step 10
+Action:  search[old style hair color]
+Obvervation:  Invalid action!
+
+Step 11
+Action:  search[brown hair color]
+Obvervation:  Invalid action!
+
+Step 12
+Action:  search[brown hair color single pack]
+Obvervation:  Invalid action!
+
+Step 13
+Action:  search[old style hair dye single pack]
+Obvervation:  Invalid action!
+
+Step 14
+Action:  search[old style hair color single pack]
+Obvervation:  Invalid action!

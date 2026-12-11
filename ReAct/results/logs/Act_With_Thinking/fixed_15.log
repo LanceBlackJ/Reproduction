@@ -1,0 +1,90 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_15
+Observation:  WebShop 
+Instruction: 
+i need a gingko light and 20"x20" pillow cover that is hand painted, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[gingko light 20x20 hand painted pillow cover]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08PJ5FKX2]
+UPOOS Set of 2 Throw Pillow Cover Watercolor Paint Pastel Pink Light and Dark Gray Stripes Brush Strokes Cool Decorative Pillow Case Home Decor Square 20x20 Inches Pillowcase 
+$12.9 
+[B08SHKDKYT]
+Hexagram Farmhouse Pillow Covers 20x20 Set of 4, Buffalo Plaid Turck Farmhouse Decor Cushion Covers, Farm House Quotes Decorative Linen Outdoor Throw Pillows for Couch Sofa Home Decorations 
+$18.99 
+[B09QHYWNTD]
+Easter Pillow Covers 22x22 Inch Bunny Decoration Egg Flower Throw Pillow Covers Set of 4 Rabbit Decorative Cushion case for Home Sofa Couch Decor 
+$12.99 
+
+Step 2
+Action:  click[B08PJ5FKX2]
+Obvervation:  [Back to Search]
+[< Prev]
+size [16 x 16 inches][16 x 16 2pcs][18 x 18 inches][18 x 18 2pcs][20 x 20 inches][20 x 20 2pcs][22 x 22 inches][24 x 24 inches][26 x 26 inches]
+color [multi 9][multi 10]
+UPOOS Set of 2 Throw Pillow Cover Watercolor Paint Pastel Pink Light and Dark Gray Stripes Brush Strokes Cool Decorative Pillow Case Home Decor Square 20x20 Inches Pillowcase 
+Price: $12.9 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[20 x 20 inches]
+Obvervation:  You have clicked 20 x 20 inches.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.25
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_15
+Observation:  WebShop 
+Instruction: 
+i need a gingko light and 20"x20" pillow cover that is hand painted, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[gingko light 20x20 hand painted pillow cover]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B08PJ5FKX2]
+UPOOS Set of 2 Throw Pillow Cover Watercolor Paint Pastel Pink Light and Dark Gray Stripes Brush Strokes Cool Decorative Pillow Case Home Decor Square 20x20 Inches Pillowcase 
+$12.9 
+[B08SHKDKYT]
+Hexagram Farmhouse Pillow Covers 20x20 Set of 4, Buffalo Plaid Turck Farmhouse Decor Cushion Covers, Farm House Quotes Decorative Linen Outdoor Throw Pillows for Couch Sofa Home Decorations 
+$18.99 
+[B09QHYWNTD]
+Easter Pillow Covers 22x22 Inch Bunny Decoration Egg Flower Throw Pillow Covers Set of 4 Rabbit Decorative Cushion case for Home Sofa Couch Decor 
+$12.99 
+
+Step 2
+Action:  click[B08PJ5FKX2]
+Obvervation:  [Back to Search]
+[< Prev]
+size [16 x 16 inches][16 x 16 2pcs][18 x 18 inches][18 x 18 2pcs][20 x 20 inches][20 x 20 2pcs][22 x 22 inches][24 x 24 inches][26 x 26 inches]
+color [multi 9][multi 10]
+UPOOS Set of 2 Throw Pillow Cover Watercolor Paint Pastel Pink Light and Dark Gray Stripes Brush Strokes Cool Decorative Pillow Case Home Decor Square 20x20 Inches Pillowcase 
+Price: $12.9 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[20 x 20 inches]
+Obvervation:  You have clicked 20 x 20 inches.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.25

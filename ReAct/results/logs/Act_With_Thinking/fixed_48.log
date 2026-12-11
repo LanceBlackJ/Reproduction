@@ -1,0 +1,78 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_48
+Observation:  WebShop 
+Instruction: 
+find me a motion detection high definition outdoor camera with 1080p hd definition, and price lower than 160.00 dollars 
+[Search]
+
+Step 1
+Action:  search[motion detection high definition outdoor camera 1080p hd definition price < 160.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09N6S4L38]
+Hidden Camera Mini Spy Camera with Night Vision, 1080P HD Spy Camera ,Nanny Cam for Home Secuirity, Motion Detection for Car, Pet, Office Indoor/Outdoor 
+$29.99 
+[B09JW8H3TX]
+Portable camera Hidden Cameras, Outdoor High-definition Infrared Cameras, Home Security Systems 1080 High-definition Resolution Security Camera Indoor Suitable for Rooms, Outdoor Shops. Hidden camera 
+$25.74 
+[B07SW3JXH3]
+Security Camera System Outdoor, 1080P Home Camera 4Pcs with 1T Hard Drive, Waterproof CCTV Home Surveillance Cameras for House Apartment Shop Indoor, Night Vision, Motion Alert 
+$100.0 
+
+Step 2
+Action:  click[B07SW3JXH3]
+Obvervation:  [Back to Search]
+[< Prev]
+Security Camera System Outdoor, 1080P Home Camera 4Pcs with 1T Hard Drive, Waterproof CCTV Home Surveillance Cameras for House Apartment Shop Indoor, Night Vision, Motion Alert 
+Price: $100.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_48
+Observation:  WebShop 
+Instruction: 
+find me a motion detection high definition outdoor camera with 1080p hd definition, and price lower than 160.00 dollars 
+[Search]
+
+Step 1
+Action:  search[motion detection high definition outdoor camera 1080p hd definition price < 160.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B09N6S4L38]
+Hidden Camera Mini Spy Camera with Night Vision, 1080P HD Spy Camera ,Nanny Cam for Home Secuirity, Motion Detection for Car, Pet, Office Indoor/Outdoor 
+$29.99 
+[B09JW8H3TX]
+Portable camera Hidden Cameras, Outdoor High-definition Infrared Cameras, Home Security Systems 1080 High-definition Resolution Security Camera Indoor Suitable for Rooms, Outdoor Shops. Hidden camera 
+$25.74 
+[B07SW3JXH3]
+Security Camera System Outdoor, 1080P Home Camera 4Pcs with 1T Hard Drive, Waterproof CCTV Home Surveillance Cameras for House Apartment Shop Indoor, Night Vision, Motion Alert 
+$100.0 
+
+Step 2
+Action:  click[B07SW3JXH3]
+Obvervation:  [Back to Search]
+[< Prev]
+Security Camera System Outdoor, 1080P Home Camera 4Pcs with 1T Hard Drive, Waterproof CCTV Home Surveillance Cameras for House Apartment Shop Indoor, Night Vision, Motion Alert 
+Price: $100.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

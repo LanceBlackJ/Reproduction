@@ -1,0 +1,49 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_65
+Observation:  WebShop 
+Instruction: 
+i nee all natural but no artificial ingredients savory and spicy sauce, 3 pack with sweet kick mustard flavor, and price lower than 140.00 dollars 
+[Search]
+
+Step 1
+Action:  search[all natural savory spicy sauce 3 pack sweet kick mustard]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B07M6LWR7C]
+Wide Open Foods Creole Sauce - All Around Condiment - All Natural No Artificial Ingredients Savory and Spicy Dressing Great on Anything Versatile Use for Grilling Cooking Marinade and More 
+$100.0 
+[B08RSMBCW8]
+Rustic Tomato Sweet and Savory Chili Sauce, 12 OZ 
+$11.99 
+[B0781MT9H6]
+HoneyBlaze Sweet with a Kick - Hot 1/2 Gallon Buffalo Wings Sauce - Sweet, Spicy, Savory - All Natural Recipe - Pure Honey, Real Butter - No Artificial Preservatives, Flavors - Cooking, Marinade, Grilling 
+$24.99 
+
+Step 2
+Action:  click[B07M6LWR7C]
+Obvervation:  [Back to Search]
+[< Prev]
+flavor name [darn good bbq][sweet kick mustard][wasabi][creole][chipotle][white bbq]
+size [1 pack][3 pack][16 oz][16 fl oz (pack of 1)][16 fl oz (pack of 3)]
+Wide Open Foods Creole Sauce - All Around Condiment - All Natural No Artificial Ingredients Savory and Spicy Dressing Great on Anything Versatile Use for Grilling Cooking Marinade and More 
+Price: $100.0 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[sweet kick mustard]
+Obvervation:  You have clicked sweet kick mustard.
+
+Step 4
+Action:  click[3 pack]
+Obvervation:  You have clicked 3 pack.
+
+Step 5
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0

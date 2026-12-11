@@ -1,0 +1,78 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_50
+Observation:  WebShop 
+Instruction: 
+i want to find a women's gift set that contains long-lasting edt spray and body cream, and price lower than 110.00 dollars 
+[Search]
+
+Step 1
+Action:  search[women's gift set long-lasting edt spray body cream price < 110.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000C20ZHE]
+Mackie By Bob Mackie For Women. Set-EDT Spray 3.4 Ounces & Body Lotion 6.7 Ounces 
+$24.81 
+[B000C1UDZY]
+Cool Water by Zino Davidoff for Women - 3 Pc Gift Set 3.4oz EDT Spray, 2.5oz Gentle Shower Breeze, 2.5oz Moisturizing Body Lotion 
+$100.0 
+[B0154CTH66]
+White Diamonds by Elizabeth Taylor for Women - 4 Pc Gift Set 3.3oz EDT Spray, 3.3oz Gentle Moisturizing Body Wash, 3.3oz Perfumed Body Lotion, 10ml EDT Spray 
+$46.85 
+
+Step 2
+Action:  click[B000C20ZHE]
+Obvervation:  [Back to Search]
+[< Prev]
+Mackie By Bob Mackie For Women. Set-EDT Spray 3.4 Ounces & Body Lotion 6.7 Ounces 
+Price: $24.81 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_50
+Observation:  WebShop 
+Instruction: 
+i want to find a women's gift set that contains long-lasting edt spray and body cream, and price lower than 110.00 dollars 
+[Search]
+
+Step 1
+Action:  search[women's gift set long-lasting edt spray body cream price < 110.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B000C20ZHE]
+Mackie By Bob Mackie For Women. Set-EDT Spray 3.4 Ounces & Body Lotion 6.7 Ounces 
+$24.81 
+[B000C1UDZY]
+Cool Water by Zino Davidoff for Women - 3 Pc Gift Set 3.4oz EDT Spray, 2.5oz Gentle Shower Breeze, 2.5oz Moisturizing Body Lotion 
+$100.0 
+[B0154CTH66]
+White Diamonds by Elizabeth Taylor for Women - 4 Pc Gift Set 3.3oz EDT Spray, 3.3oz Gentle Moisturizing Body Wash, 3.3oz Perfumed Body Lotion, 10ml EDT Spray 
+$46.85 
+
+Step 2
+Action:  click[B000C20ZHE]
+Obvervation:  [Back to Search]
+[< Prev]
+Mackie By Bob Mackie For Women. Set-EDT Spray 3.4 Ounces & Body Lotion 6.7 Ounces 
+Price: $24.81 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

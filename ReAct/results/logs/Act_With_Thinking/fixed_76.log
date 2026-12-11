@@ -1,0 +1,78 @@
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_76
+Observation:  WebShop 
+Instruction: 
+i want a mid century console sofa table, and price lower than 80.00 dollars 
+[Search]
+
+Step 1
+Action:  search[mid century console sofa table price < 80.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B01N9FP2GM]
+SIMPLIHOME Harper SOLID WOOD 40 inch Wide Mid Century Modern Hallway Console Sofa Entryway Table in Walnut Brown with Storage, 4 Drawers, for the Living Room, Entryway and Bedroom 
+$359.99 
+[B0733TPLRZ]
+Smart Home CB29287 Mid Century Modern Sofa Console Table with Drawers, Red Cocoa Color, Side Table for Living Room 
+$145.0 
+[B09G9T2X9W]
+Banhey TV Stand, Entertainment Center TV Table Console TV Cabinet Wood Retro TV Stand Mid Century Modern with Storage - Gaming TV Stand for 50 inch TV - TV Stand for Media Cable Box Gaming Consoles 
+$89.99 
+
+Step 2
+Action:  click[B09G9T2X9W]
+Obvervation:  [Back to Search]
+[< Prev]
+Banhey TV Stand, Entertainment Center TV Table Console TV Cabinet Wood Retro TV Stand Mid Century Modern with Storage - Gaming TV Stand for 50 inch TV - TV Stand for Media Cable Box Gaming Consoles 
+Price: $89.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5
+
+========== New Attempt ==========
+Method: Act_With_Thinking
+Task: fixed_76
+Observation:  WebShop 
+Instruction: 
+i want a mid century console sofa table, and price lower than 80.00 dollars 
+[Search]
+
+Step 1
+Action:  search[mid century console sofa table price < 80.00]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B01N9FP2GM]
+SIMPLIHOME Harper SOLID WOOD 40 inch Wide Mid Century Modern Hallway Console Sofa Entryway Table in Walnut Brown with Storage, 4 Drawers, for the Living Room, Entryway and Bedroom 
+$359.99 
+[B0733TPLRZ]
+Smart Home CB29287 Mid Century Modern Sofa Console Table with Drawers, Red Cocoa Color, Side Table for Living Room 
+$145.0 
+[B09G9T2X9W]
+Banhey TV Stand, Entertainment Center TV Table Console TV Cabinet Wood Retro TV Stand Mid Century Modern with Storage - Gaming TV Stand for 50 inch TV - TV Stand for Media Cable Box Gaming Consoles 
+$89.99 
+
+Step 2
+Action:  click[B09G9T2X9W]
+Obvervation:  [Back to Search]
+[< Prev]
+Banhey TV Stand, Entertainment Center TV Table Console TV Cabinet Wood Retro TV Stand Mid Century Modern with Storage - Gaming TV Stand for 50 inch TV - TV Stand for Media Cable Box Gaming Consoles 
+Price: $89.99 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.5

@@ -1,0 +1,44 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_70
+Observation:  WebShop 
+Instruction: 
+i need a purple braces brush that is easy to carry, and price lower than 50.00 dollars 
+[Search]
+
+Step 1
+Action:  search[purple braces brush easy to carry]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B092ZW41L4]
+Oral Care Kit Orthodontic Care Tools Orthodontic Oral Care Set with ABS + Plastic for Braces and Teeth Detail Cleaning 
+$10.79 
+[B09SHYYZ4V]
+Interdental Brush Soft Head Professional Portable Orthodontic Brace Cleaning Brush for Oral Care, Braces Brush for Cleaner Interdental Brush,Toothpick Cleaners Tooth Cleaning Tool(Blue) 
+$6.29 
+[B09K3YK7HK]
+Healifty 10pcs Interdental Brush Original Cleaners Dental Brushes Between Teeth Braces Toothpick Oral Dental Hygiene Flosser Cleaning Tool ( Purple ) 
+$9.79 
+
+Step 2
+Action:  click[B09K3YK7HK]
+Obvervation:  [Back to Search]
+[< Prev]
+color [blue][green][pink][purple][red][white][yellow]
+Healifty 10pcs Interdental Brush Original Cleaners Dental Brushes Between Teeth Braces Toothpick Oral Dental Hygiene Flosser Cleaning Tool ( Purple ) 
+Price: $9.79 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[purple]
+Obvervation:  You have clicked purple.
+
+Step 4
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 0.6666666666666666

@@ -1,0 +1,2410 @@
+{
+    "Act_Without_Thinking": {
+        "fixed_0": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.7492941000964493
+        },
+        "fixed_1": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.3198151999386027
+        },
+        "fixed_2": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.5731070999754593
+        },
+        "fixed_3": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.6115102000767365
+        },
+        "fixed_4": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 2.5005624999757856
+        },
+        "fixed_5": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 26.941024599946104
+        },
+        "fixed_6": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.568591699935496
+        },
+        "fixed_7": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 5.79902909998782
+        },
+        "fixed_8": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.366770900087431
+        },
+        "fixed_9": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.98481100006029
+        },
+        "fixed_10": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 46.079552600043826
+        },
+        "fixed_11": {
+            "reward": 0.8,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.927827300038189
+        },
+        "fixed_12": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.812855900032446
+        },
+        "fixed_13": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 36.051354600000195
+        },
+        "fixed_14": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.9999712000135332
+        },
+        "fixed_15": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.463992799981497
+        },
+        "fixed_16": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.419620800064877
+        },
+        "fixed_17": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.353808399988338
+        },
+        "fixed_18": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.461134000099264
+        },
+        "fixed_19": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.898204100085422
+        },
+        "fixed_20": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 14.398297699983232
+        },
+        "fixed_21": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.6470222999341786
+        },
+        "fixed_22": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.61430650006514
+        },
+        "fixed_23": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.848739200038835
+        },
+        "fixed_24": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.39058060001116
+        },
+        "fixed_25": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.335788099910133
+        },
+        "fixed_26": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.0719258999452
+        },
+        "fixed_27": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 49.565027299919166
+        },
+        "fixed_28": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.670661899959669
+        },
+        "fixed_29": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.011559800012037
+        },
+        "fixed_30": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 5.564532299991697
+        },
+        "fixed_31": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 16.313670900068246
+        },
+        "fixed_32": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 37.47507270006463
+        },
+        "fixed_33": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.299633799935691
+        },
+        "fixed_34": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.070092699956149
+        },
+        "fixed_35": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 16.69853219995275
+        },
+        "fixed_36": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 30.919048000010662
+        },
+        "fixed_37": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 40.21668889990542
+        },
+        "fixed_38": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 55.45209779997822
+        },
+        "fixed_39": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.735319800092839
+        },
+        "fixed_40": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 9.11545310006477
+        },
+        "fixed_41": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.6584259000374
+        },
+        "fixed_42": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.68910479999613
+        },
+        "fixed_43": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 21.73502339993138
+        },
+        "fixed_44": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.1977375000715256
+        },
+        "fixed_45": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.3678138999966905
+        },
+        "fixed_46": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.81241640006192
+        },
+        "fixed_47": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.859966399963014
+        },
+        "fixed_48": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 8.254412800073624
+        },
+        "fixed_49": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.55318879999686
+        },
+        "fixed_50": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.904607499949634
+        },
+        "fixed_51": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.105173600022681
+        },
+        "fixed_52": {
+            "reward": 0.06666666666666667,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.392860800027847
+        },
+        "fixed_53": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.194557999959216
+        },
+        "fixed_54": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.50729500001762
+        },
+        "fixed_55": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.9493965000147
+        },
+        "fixed_56": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.140580900013447
+        },
+        "fixed_57": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 9.014514400041662
+        },
+        "fixed_58": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 9.257520099985413
+        },
+        "fixed_59": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 44.381327499984764
+        },
+        "fixed_60": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.30033190001268
+        },
+        "fixed_61": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.056301899952814
+        },
+        "fixed_62": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.202779900049791
+        },
+        "fixed_63": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.771879100007936
+        },
+        "fixed_64": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 5.736423399997875
+        },
+        "fixed_65": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.370830500032753
+        },
+        "fixed_66": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.041514700045809
+        },
+        "fixed_67": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 9.655905400053598
+        },
+        "fixed_68": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.368889099918306
+        },
+        "fixed_69": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 42.526494699995965
+        },
+        "fixed_70": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.4507164999376982
+        },
+        "fixed_71": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 8.812189200078137
+        },
+        "fixed_72": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.081032800022513
+        },
+        "fixed_73": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.258289000019431
+        },
+        "fixed_74": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.106469499995
+        },
+        "fixed_75": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.064446299918927
+        },
+        "fixed_76": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.235353500000201
+        },
+        "fixed_77": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.965363600058481
+        },
+        "fixed_78": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.551410599960946
+        },
+        "fixed_79": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.829310899949633
+        },
+        "fixed_80": {
+            "reward": 0.3,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 19.634334000060335
+        },
+        "fixed_81": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.758069599978626
+        },
+        "fixed_82": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.94045280001592
+        },
+        "fixed_83": {
+            "reward": 0.8333333333333334,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 20.88457760005258
+        },
+        "fixed_84": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.068916199961677
+        },
+        "fixed_85": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.440042199916206
+        },
+        "fixed_86": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.703075300087221
+        },
+        "fixed_87": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.29144250007812
+        },
+        "fixed_88": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.304215500014834
+        },
+        "fixed_89": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.05282189999707
+        },
+        "fixed_90": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 42.68692600005306
+        },
+        "fixed_91": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.328367399983108
+        },
+        "fixed_92": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.021545900031924
+        },
+        "fixed_93": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.509718699962832
+        },
+        "fixed_94": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 7.670376599999145
+        },
+        "fixed_95": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.2878987999865785
+        },
+        "fixed_96": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.689076700014994
+        },
+        "fixed_97": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 24.12271609995514
+        },
+        "fixed_98": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.4865480000153184
+        },
+        "fixed_99": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.9297813000157475
+        }
+    },
+    "ReAct_Without_Thinking": {
+        "fixed_0": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.376606799894944
+        },
+        "fixed_1": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.475000000093132
+        },
+        "fixed_2": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.24124549992848
+        },
+        "fixed_3": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 25.736819899990223
+        },
+        "fixed_4": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.743748200009577
+        },
+        "fixed_5": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.488903300021775
+        },
+        "fixed_6": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 20.83866579993628
+        },
+        "fixed_7": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 53.096140799927525
+        },
+        "fixed_8": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.29862370004412
+        },
+        "fixed_9": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.633628199924715
+        },
+        "fixed_10": {
+            "reward": 0.8,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.356294199940749
+        },
+        "fixed_11": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 48.206360900076106
+        },
+        "fixed_12": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.236071599996649
+        },
+        "fixed_13": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.940686900052242
+        },
+        "fixed_14": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 36.470358600025065
+        },
+        "fixed_15": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.51707060006447
+        },
+        "fixed_16": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 20.383333000005223
+        },
+        "fixed_17": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 17.96137099992484
+        },
+        "fixed_18": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.65495390002616
+        },
+        "fixed_19": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.692110100062564
+        },
+        "fixed_20": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 40.82395480002742
+        },
+        "fixed_21": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.34331529994961
+        },
+        "fixed_22": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.127516599954106
+        },
+        "fixed_23": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.084026199998334
+        },
+        "fixed_24": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 29.927877100068145
+        },
+        "fixed_25": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.950900799944066
+        },
+        "fixed_26": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.34092369989958
+        },
+        "fixed_27": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.8630439999979
+        },
+        "fixed_28": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.97542530007195
+        },
+        "fixed_29": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 17.39633859996684
+        },
+        "fixed_30": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.12216080003418
+        },
+        "fixed_31": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 18.23696209990885
+        },
+        "fixed_32": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.7485284000868
+        },
+        "fixed_33": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 34.64139900007285
+        },
+        "fixed_34": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.350445799995214
+        },
+        "fixed_35": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 21.642480699927546
+        },
+        "fixed_36": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.46159299998544
+        },
+        "fixed_37": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.02000889996998
+        },
+        "fixed_38": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 49.71920940000564
+        },
+        "fixed_39": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.42743659997359
+        },
+        "fixed_40": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 34.66345250001177
+        },
+        "fixed_41": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 43.72736849996727
+        },
+        "fixed_42": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.451061600004323
+        },
+        "fixed_43": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 20.014741100021638
+        },
+        "fixed_44": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 16.047834899974987
+        },
+        "fixed_45": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.540799699956551
+        },
+        "fixed_46": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.71897019993048
+        },
+        "fixed_47": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.839658200042322
+        },
+        "fixed_48": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.89899549994152
+        },
+        "fixed_49": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.21454000007361
+        },
+        "fixed_50": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 30.492004999890924
+        },
+        "fixed_51": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 21.739571299985982
+        },
+        "fixed_52": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 52.611988899996504
+        },
+        "fixed_53": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.529637099942192
+        },
+        "fixed_54": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.359874799964018
+        },
+        "fixed_55": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.410976399900392
+        },
+        "fixed_56": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.210685799946077
+        },
+        "fixed_57": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.459726499975659
+        },
+        "fixed_58": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.6798443000298
+        },
+        "fixed_59": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 42.016743700020015
+        },
+        "fixed_60": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.756459099939093
+        },
+        "fixed_61": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 25.869764600065537
+        },
+        "fixed_62": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.180187699967064
+        },
+        "fixed_63": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.955180100048892
+        },
+        "fixed_64": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.896159800002351
+        },
+        "fixed_65": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.14757709996775
+        },
+        "fixed_66": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.333775000064634
+        },
+        "fixed_67": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.50510499998927
+        },
+        "fixed_68": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 16.85273380007129
+        },
+        "fixed_69": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.334361100103706
+        },
+        "fixed_70": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 21.4937836000463
+        },
+        "fixed_71": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.62623990001157
+        },
+        "fixed_72": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 47.676319999969564
+        },
+        "fixed_73": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.52795750007499
+        },
+        "fixed_74": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.04980100004468
+        },
+        "fixed_75": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 45.08389399992302
+        },
+        "fixed_76": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 33.45069800002966
+        },
+        "fixed_77": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.34797769994475
+        },
+        "fixed_78": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.819120200001635
+        },
+        "fixed_79": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 13.852332000038587
+        },
+        "fixed_80": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 13.121606500004418
+        },
+        "fixed_81": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.869435500004329
+        },
+        "fixed_82": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 12.479805800016038
+        },
+        "fixed_83": {
+            "reward": 0.8333333333333334,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.092060600058176
+        },
+        "fixed_84": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.205375199904665
+        },
+        "fixed_85": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.349863999988884
+        },
+        "fixed_86": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 14.639242600067519
+        },
+        "fixed_87": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.969719000044279
+        },
+        "fixed_88": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.890014500007965
+        },
+        "fixed_89": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 7.429845599923283
+        },
+        "fixed_90": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 17.034369900007732
+        },
+        "fixed_91": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.996286300010979
+        },
+        "fixed_92": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.471813600044698
+        },
+        "fixed_93": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.77776329999324
+        },
+        "fixed_94": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 27.181404300034046
+        },
+        "fixed_95": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.353680800064467
+        },
+        "fixed_96": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 47.56352279998828
+        },
+        "fixed_97": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.632539100013673
+        },
+        "fixed_98": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.134833700023592
+        },
+        "fixed_99": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.08087130007334
+        }
+    },
+    "Act_With_Thinking": {
+        "fixed_0": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.8405564998975024
+        },
+        "fixed_1": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.542777099995874
+        },
+        "fixed_2": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.503198299906217
+        },
+        "fixed_3": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 9.410435799974948
+        },
+        "fixed_4": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.1371258000144735
+        },
+        "fixed_5": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.145073399995454
+        },
+        "fixed_6": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.582324400078505
+        },
+        "fixed_7": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.775186799932271
+        },
+        "fixed_8": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.336597799905576
+        },
+        "fixed_9": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 1.992739800014533
+        },
+        "fixed_10": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 10.03579420002643
+        },
+        "fixed_11": {
+            "reward": 0.8,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.5940078999847174
+        },
+        "fixed_12": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.8534640999278054
+        },
+        "fixed_13": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.958611199981533
+        },
+        "fixed_14": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.5221016000723466
+        },
+        "fixed_15": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.3247389000607654
+        },
+        "fixed_16": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 4.210274000070058
+        },
+        "fixed_17": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.8854618000332266
+        },
+        "fixed_18": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.4638642999343574
+        },
+        "fixed_19": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.298366400063969
+        },
+        "fixed_20": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.3310368000529706
+        },
+        "fixed_21": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.3553988999919966
+        },
+        "fixed_22": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.2005443999078125
+        },
+        "fixed_23": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 30.364378200029023
+        },
+        "fixed_24": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 19.45291659992654
+        },
+        "fixed_25": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.059794300002977
+        },
+        "fixed_26": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 30.873573899967596
+        },
+        "fixed_27": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 50.79100119997747
+        },
+        "fixed_28": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.365397799992934
+        },
+        "fixed_29": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 4.999334799940698
+        },
+        "fixed_30": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.595617100014351
+        },
+        "fixed_31": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.444771300069988
+        },
+        "fixed_32": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 30.670595100033097
+        },
+        "fixed_33": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.6280340999364853
+        },
+        "fixed_34": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 36.94472149992362
+        },
+        "fixed_35": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 20.839798499946482
+        },
+        "fixed_36": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 27.11988619994372
+        },
+        "fixed_37": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.66237280005589
+        },
+        "fixed_38": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 57.26112999999896
+        },
+        "fixed_39": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.882951099891216
+        },
+        "fixed_40": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.719701100024395
+        },
+        "fixed_41": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.815455599920824
+        },
+        "fixed_42": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.4637468999717385
+        },
+        "fixed_43": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.66475730005186
+        },
+        "fixed_44": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.1829564999789
+        },
+        "fixed_45": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 17.272361399955116
+        },
+        "fixed_46": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.089481599978171
+        },
+        "fixed_47": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 7.5744471999350935
+        },
+        "fixed_48": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 5.839362500002608
+        },
+        "fixed_49": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.003007399966009
+        },
+        "fixed_50": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.1322435000911355
+        },
+        "fixed_51": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 28.97103270003572
+        },
+        "fixed_52": {
+            "reward": 0.06666666666666667,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 2.329668699996546
+        },
+        "fixed_53": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.0676433000480756
+        },
+        "fixed_54": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.826885599992238
+        },
+        "fixed_55": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 48.56514929991681
+        },
+        "fixed_56": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 2.719199600047432
+        },
+        "fixed_57": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.975218900013715
+        },
+        "fixed_58": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.250576199963689
+        },
+        "fixed_59": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 55.37238050007727
+        },
+        "fixed_60": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 44.30828140000813
+        },
+        "fixed_61": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.492092299973592
+        },
+        "fixed_62": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 9.83124339999631
+        },
+        "fixed_63": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.150022400077432
+        },
+        "fixed_64": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 7.417133199982345
+        },
+        "fixed_65": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 37.92237309995107
+        },
+        "fixed_66": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.686491700005718
+        },
+        "fixed_67": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.13257579994388
+        },
+        "fixed_68": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 45.34745070000645
+        },
+        "fixed_69": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.431555500021204
+        },
+        "fixed_70": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.842627699952573
+        },
+        "fixed_71": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.505292500020005
+        },
+        "fixed_72": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.6788292999845
+        },
+        "fixed_73": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.777205800055526
+        },
+        "fixed_74": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.943703099968843
+        },
+        "fixed_75": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 3.4849953999510035
+        },
+        "fixed_76": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.14606299996376
+        },
+        "fixed_77": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 20.51123149995692
+        },
+        "fixed_78": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 26.646115300012752
+        },
+        "fixed_79": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.2594631999963894
+        },
+        "fixed_80": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.276330700027756
+        },
+        "fixed_81": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 21.977715599932708
+        },
+        "fixed_82": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.605612999992445
+        },
+        "fixed_83": {
+            "reward": 0.8333333333333334,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.750468499958515
+        },
+        "fixed_84": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 16.3279505999526
+        },
+        "fixed_85": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 19.268050800077617
+        },
+        "fixed_86": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 3.602252100012265
+        },
+        "fixed_87": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.20566089998465
+        },
+        "fixed_88": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.382530999951996
+        },
+        "fixed_89": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.398545900010504
+        },
+        "fixed_90": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.63548100006301
+        },
+        "fixed_91": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.209504300029948
+        },
+        "fixed_92": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.500969199929386
+        },
+        "fixed_93": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.897102399962023
+        },
+        "fixed_94": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.061836100067012
+        },
+        "fixed_95": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 5.798205900005996
+        },
+        "fixed_96": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.22946790000424
+        },
+        "fixed_97": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.994949200074188
+        },
+        "fixed_98": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.148090699920431
+        },
+        "fixed_99": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.908314900007099
+        }
+    },
+    "ReAct_With_Thinking": {
+        "fixed_0": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 46.82711890002247
+        },
+        "fixed_1": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 14.403494299971499
+        },
+        "fixed_2": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.5692555999849
+        },
+        "fixed_3": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.601411699899472
+        },
+        "fixed_4": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 18.20108530006837
+        },
+        "fixed_5": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.82839869998861
+        },
+        "fixed_6": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 21.472256000037305
+        },
+        "fixed_7": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.994043600047007
+        },
+        "fixed_8": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 44.81417969998438
+        },
+        "fixed_9": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 4.894103999948129
+        },
+        "fixed_10": {
+            "reward": 0.8,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.030213600024581
+        },
+        "fixed_11": {
+            "reward": 0.8,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 26.818030699971132
+        },
+        "fixed_12": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 20.348295799922198
+        },
+        "fixed_13": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 11.701584000024013
+        },
+        "fixed_14": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 48.11157770000864
+        },
+        "fixed_15": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 30.111748700030148
+        },
+        "fixed_16": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 10.83292759989854
+        },
+        "fixed_17": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.33060159999877
+        },
+        "fixed_18": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 16.34637489996385
+        },
+        "fixed_19": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 43.85999729996547
+        },
+        "fixed_20": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.18330159992911
+        },
+        "fixed_21": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 36.134557600016706
+        },
+        "fixed_22": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 47.0675352999242
+        },
+        "fixed_23": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 16.830918800085783
+        },
+        "fixed_24": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 33.39878940000199
+        },
+        "fixed_25": {
+            "reward": 0.6,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.991153500042856
+        },
+        "fixed_26": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 54.120878000045195
+        },
+        "fixed_27": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 25.27726680005435
+        },
+        "fixed_28": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.99263290001545
+        },
+        "fixed_29": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 22.778977799927816
+        },
+        "fixed_30": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 5.259202199988067
+        },
+        "fixed_31": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 22.892979399999604
+        },
+        "fixed_32": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.65781549992971
+        },
+        "fixed_33": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.531120800063945
+        },
+        "fixed_34": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.5906832999317
+        },
+        "fixed_35": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.121015700045973
+        },
+        "fixed_36": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.72126590006519
+        },
+        "fixed_37": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 12.533429399947636
+        },
+        "fixed_38": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.698534699971788
+        },
+        "fixed_39": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.23368840001058
+        },
+        "fixed_40": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 35.41563479998149
+        },
+        "fixed_41": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 21.711453499970958
+        },
+        "fixed_42": {
+            "reward": 0.0,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.079023399972357
+        },
+        "fixed_43": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 16.81013030000031
+        },
+        "fixed_44": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.929236200056039
+        },
+        "fixed_45": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 18.39972999994643
+        },
+        "fixed_46": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 35.279961599968374
+        },
+        "fixed_47": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 12.493280400056392
+        },
+        "fixed_48": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 24.26602640002966
+        },
+        "fixed_49": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 8.82952279993333
+        },
+        "fixed_50": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.960275600082241
+        },
+        "fixed_51": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.488295900053345
+        },
+        "fixed_52": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 49.69531720003579
+        },
+        "fixed_53": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.148240600014105
+        },
+        "fixed_54": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.419171900022775
+        },
+        "fixed_55": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.305601500091143
+        },
+        "fixed_56": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 23.554309500032105
+        },
+        "fixed_57": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 6.453561900067143
+        },
+        "fixed_58": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 35.75928019999992
+        },
+        "fixed_59": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.29213419998996
+        },
+        "fixed_60": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.691117199952714
+        },
+        "fixed_61": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 27.787766300025396
+        },
+        "fixed_62": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 26.868413399904966
+        },
+        "fixed_63": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 6.281462899991311
+        },
+        "fixed_64": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.421745399944484
+        },
+        "fixed_65": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 38.70810619997792
+        },
+        "fixed_66": {
+            "reward": 0.1,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 13.102420400013216
+        },
+        "fixed_67": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.635651899967343
+        },
+        "fixed_68": {
+            "reward": 0.5,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 29.842411800054833
+        },
+        "fixed_69": {
+            "reward": 0.75,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.89182349992916
+        },
+        "fixed_70": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 15.933882300043479
+        },
+        "fixed_71": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.81415009999182
+        },
+        "fixed_72": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 46.50612799997907
+        },
+        "fixed_73": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 13.828846600023098
+        },
+        "fixed_74": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 39.47298319998663
+        },
+        "fixed_75": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 17.87691549991723
+        },
+        "fixed_76": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.57219159998931
+        },
+        "fixed_77": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 11.063131999922916
+        },
+        "fixed_78": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 34.534262000001036
+        },
+        "fixed_79": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 31.60854210006073
+        },
+        "fixed_80": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.04125899996143
+        },
+        "fixed_81": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.709408499998972
+        },
+        "fixed_82": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 48.84811499994248
+        },
+        "fixed_83": {
+            "reward": 0.8333333333333334,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.174145499942824
+        },
+        "fixed_84": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.07584200007841
+        },
+        "fixed_85": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 15.894807099946775
+        },
+        "fixed_86": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 40.47202510002535
+        },
+        "fixed_87": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 14.735033000004478
+        },
+        "fixed_88": {
+            "reward": 0.3333333333333333,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 10.649118799949065
+        },
+        "fixed_89": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 20.197464199969545
+        },
+        "fixed_90": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.420653100009076
+        },
+        "fixed_91": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 24.00146629998926
+        },
+        "fixed_92": {
+            "reward": 0.25,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 7.007320299977437
+        },
+        "fixed_93": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 24.949650899972767
+        },
+        "fixed_94": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.17054090008605
+        },
+        "fixed_95": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 48.998847000068054
+        },
+        "fixed_96": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 41.3028604000574
+        },
+        "fixed_97": {
+            "reward": 0.6666666666666666,
+            "success": false,
+            "done": true,
+            "elapsed_seconds": 17.98478920001071
+        },
+        "fixed_98": {
+            "reward": 1.0,
+            "success": true,
+            "done": true,
+            "elapsed_seconds": 8.307952599949203
+        },
+        "fixed_99": {
+            "reward": 0.0,
+            "success": false,
+            "done": false,
+            "elapsed_seconds": 37.395542700076476
+        }
+    }
+}

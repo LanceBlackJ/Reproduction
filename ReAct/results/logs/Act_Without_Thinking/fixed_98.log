@@ -1,0 +1,39 @@
+
+========== New Attempt ==========
+Method: Act_Without_Thinking
+Task: fixed_98
+Observation:  WebShop 
+Instruction: 
+i need a fragrance free facial wash, and price lower than 40.00 dollars 
+[Search]
+
+Step 1
+Action:  search[fragrance free facial wash]
+Obvervation:  [Back to Search]
+Page 1 (Total results: 50) 
+[Next >]
+[B003BMI628]
+Neutrogena Liquid Fragrance-Free Gentle Facial Cleanser with Glycerin, Hypoallergenic & Oil-Free Mild Face Wash Unscented, 8 Fl Oz 
+$6.97 
+[B000052YLN]
+Neutrogena Original Fragrance-Free Facial Cleansing Bar with Glycerin, Pure & Transparent Gentle Face Wash Bar Soap, Free of Harsh Detergents, Dyes & Hardeners, 3.5 oz 
+$2.13 
+[B0869KN3TK]
+Curel Foaming Daily Face Wash for Sensitive Skin, Hydrating Facial Cleanser for Dry Skin, pH-Balanced and Fragrance-Free, White, 5 Oz 
+$20.0 
+
+Step 2
+Action:  click[B003BMI628]
+Obvervation:  [Back to Search]
+[< Prev]
+Neutrogena Liquid Fragrance-Free Gentle Facial Cleanser with Glycerin, Hypoallergenic & Oil-Free Mild Face Wash Unscented, 8 Fl Oz 
+Price: $6.97 
+Rating: N.A. 
+[Description]
+[Features]
+[Reviews]
+[Buy Now]
+
+Step 3
+Action:  click[Buy Now]
+Obvervation:  Your score (min 0.0, max 1.0): 1.0
